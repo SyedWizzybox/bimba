@@ -25,11 +25,11 @@ export function HeroSection() {
       <Container>
         <div className="hero-grid">
           <div className="hero-copy">
-            <p className="eyebrow">SOUND HEALING · NUMEROLOGY · ENERGY WORK</p>
+            <p className="eyebrow">SOUND HEALING · NUMEROLOGY · PAST LIFE REGRESSION</p>
             <h1>
               Return to the
               <br />
-              <em>rhythm</em> within you.
+              <em>Rhythm</em> within you.
             </h1>
             <p className="hero-lede">
               Bimba means <em>reflection</em>. Through the vibration of singing
@@ -37,7 +37,7 @@ export function HeroSection() {
               yourself clearly — and feel at home in your own frequency.
             </p>
             <div className="hero-actions">
-              <Button>Book your first sound bath</Button>
+              <Button>Book your first one to one session</Button>
               <a className="btn btn-outline" href="#numerology">
                 Find your life path number →
               </a>

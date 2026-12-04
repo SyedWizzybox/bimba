@@ -155,6 +155,12 @@ main > section.services-list-page h1 {
 {
   color: rgb(157, 5, 103);
 }
+
+.footer-social-links .email
+{
+  color: rgb(100, 7, 7);
+}
+
 @media (max-width: 760px) {
   .site-footer .footer-grid {
     grid-template-columns: 1fr;
