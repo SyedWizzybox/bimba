@@ -12,7 +12,7 @@ export function NumerologyCalculator() {
   }
 
   return (
-    <div className="numerology-box">
+    <div className="numerology-box grid grid-cols-2 items-center gap-14">
       <div className="number-form">
         <p className="eyebrow">FREE MINI READING</p>
         <h2>What is your <em>life path</em> number?</h2>

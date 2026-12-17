@@ -1,0 +1,386 @@
+/* Responsive */
+
+@media (max-width: 1050px) {
+  .nav-links {
+    gap: 14px;
+  }
+
+  .nav-links a {
+    font-size: clamp(0.6rem, 0.8333vw, 0.9rem);
+  }
+
+  .hero-grid {
+    gap: 32px;
+  }
+
+  .hero-art {
+    grid-template-rows: repeat(2, 190px);
+  }
+
+  .hero-image {
+    min-height: 396px;
+  }
+
+  .benefits-section > .container,
+  .about-section > .container {
+    gap: 40px;
+  }
+
+  .events-layout,
+  .faq-layout {
+    gap: 36px;
+  }
+
+  .event-card {
+    grid-template-columns: 64px minmax(140px, 1fr) auto;
+    gap: 12px;
+  }
+
+  .event-date {
+    width: 64px;
+    height: 64px;
+  }
+
+  .event-status {
+    display: none;
+  }
+
+  .price-card {
+    padding: 28px;
+  }
+}
+
+@media (max-width: 760px) {
+  .container {
+    width: min(100% - 36px, 560px);
+  }
+
+  .site-header {
+    padding: 16px 5px;
+  }
+
+  .nav-action {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 72px;
+    right: 0;
+    left: 0;
+    display: none;
+    flex-direction: column;
+    gap: 18px;
+    border-bottom: 1px solid var(--line-light);
+    padding: 22px 25px;
+    background: var(--night-soft);
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+
+  .nav-links a {
+    font-size: clamp(0.7rem, 0.9722vw, 1.05rem);
+  }
+
+  .section {
+    padding: 80px 0;
+  }
+
+  .hero {
+    padding: 48px 0 80px;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .hero h1 {
+    font-size: clamp(3.5rem, 14vw, 4.75rem);
+  }
+
+  .hero-lede {
+    font-size: clamp(0.8rem, 1.1111vw, 1.2rem);
+  }
+
+  .hero-actions {
+    margin-top: 28px;
+  }
+
+  .hero-art {
+    grid-template-rows: repeat(2, 180px);
+  }
+
+  .hero-image {
+    min-height: 376px;
+    border-radius: 190px 190px 24px 24px;
+  }
+
+  .hero-rings {
+    top: 140px;
+    right: -150px;
+    width: 600px;
+    max-width: none;
+  }
+
+  .marquee {
+    padding: 22px 0;
+    font-size: clamp(1rem, 1.3889vw, 1.5rem);
+  }
+
+  .marquee .container {
+    justify-content: flex-start;
+    gap: 12px 18px;
+  }
+
+  .marquee-item {
+    gap: 14px;
+  }
+
+  .services-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 36px;
+  }
+
+  .service-grid,
+  .pricing-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .quotes-track {
+    width: 600%;
+  }
+
+  .quotes-group {
+    flex-basis: 50%;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .service-card {
+    min-height: 0;
+  }
+
+  .benefits-section > .container,
+  .why-section > .container,
+  .about-section > .container,
+  .numerology-box,
+  .events-layout,
+  .faq-layout,
+  .newsletter > .container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .benefit-image {
+    min-height: 360px;
+  }
+
+  .benefit-content h2 {
+    margin-bottom: 30px;
+  }
+
+  .benefit-grid {
+    gap: 24px 18px;
+  }
+
+  .why-section {
+    padding-bottom: 0;
+  }
+
+  .reason-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .reason-grid article {
+    padding: 24px;
+  }
+
+  .numerology-box {
+    padding: 24px 20px;
+  }
+
+  .number-result-panel {
+    padding: 10px 0;
+  }
+
+  .pricing-section {
+    padding-top: 0;
+  }
+
+  .price-card.featured {
+    transform: none;
+  }
+
+  .gallery-section {
+    padding: 35px 0 80px;
+  }
+
+  .gallery-head,
+  .events-top {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: 170px;
+  }
+
+  .gallery-grid figure.wide:first-child {
+    grid-row: span 2;
+  }
+
+  .gallery-grid figure.wide:last-child {
+    grid-column: span 2;
+  }
+
+  .events-section,
+  .process-section,
+  .faq-section {
+    padding-top: 0;
+  }
+
+  .events-layout {
+    gap: 56px;
+  }
+
+  .event-card {
+    grid-template-columns: 64px minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .event-card > a {
+    grid-column: 2;
+  }
+
+  .event-info h3 {
+    font-size: clamp(1.1rem, 1.5278vw, 1.65rem);
+  }
+
+  .learning-grid article {
+    padding: 24px;
+  }
+
+  .about-art {
+    height: 380px;
+  }
+
+  .process-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .prep-card {
+    padding: 28px;
+  }
+
+  .booking-section,
+  .newsletter {
+    padding-bottom: 80px;
+  }
+
+  .booking-card {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 32px 24px;
+  }
+
+  .booking-actions {
+    align-items: flex-start;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-grid > div:first-child {
+    grid-column: span 2;
+  }
+
+  .chat-button {
+    right: 16px;
+    bottom: 16px;
+    padding: 13px 16px;
+  }
+}
+
+@media (max-width: 430px) {
+  .container {
+    width: calc(100% - 32px);
+  }
+
+  .hero-art {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+    grid-template-rows: repeat(2, 155px);
+    gap: 10px;
+  }
+
+  .hero-image {
+    min-height: 320px;
+    border-radius: 160px 160px 20px 20px;
+  }
+
+  .hero-tile {
+    padding: 16px;
+  }
+
+  .hero-tile span {
+    font-size: clamp(0.45rem, 0.625vw, 0.675rem);
+  }
+
+  .hero-event strong {
+    font-size: clamp(1.35rem, 1.875vw, 2.025rem);
+  }
+
+  .hero-number strong {
+    font-size: clamp(4.6rem, 6.3889vw, 6.9rem);
+  }
+
+  .bowl-illustration {
+    top: 55px;
+  }
+
+  .hero-image-caption {
+    font-size: clamp(0.45rem, 0.625vw, 0.675rem);
+  }
+
+  .benefit-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-grid {
+    grid-auto-rows: 145px;
+    gap: 10px;
+  }
+
+  .gallery-grid figcaption {
+    padding: 40px 14px 14px;
+    font-size: clamp(1rem, 1.3889vw, 1.5rem);
+  }
+
+  .number-input-row input {
+    min-width: 100%;
+  }
+
+  .booking-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .booking-actions .btn {
+    width: 100%;
+  }
+
+  .chat-button span {
+    display: none;
+  }
+}
+

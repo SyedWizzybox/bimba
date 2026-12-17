@@ -1,0 +1,57 @@
+/* Newsletter */
+.newsletter {
+  padding: 0 0 120px;
+  background: var(--night);
+}
+
+.newsletter > .container {
+  border: 1px solid var(--line-light);
+  border-radius: 32px;
+}
+
+.newsletter h2 {
+  margin: 0 0 10px;
+  font-size: clamp(2rem, 4vw, 2.75rem);
+}
+
+.newsletter p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.newsletter form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.newsletter input {
+  min-width: 220px;
+  flex: 1 1 220px;
+  border-radius: 999px;
+  padding: 0 22px;
+}
+
+.newsletter input::placeholder {
+  color: #9c91b0;
+}
+
+.newsletter form button {
+  min-height: 54px;
+  border: 0;
+  border-radius: 999px;
+  padding: 0 28px;
+  background: var(--gold);
+  color: #1b1530;
+  cursor: pointer;
+  font-size: clamp(0.75rem, 1.0417vw, 1.125rem);
+  font-weight: 500;
+  transition: transform 0.5s ease;
+}
+
+.newsletter form small {
+  width: 100%;
+  color: var(--muted);
+}
+

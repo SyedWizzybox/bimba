@@ -1,0 +1,178 @@
+:root {
+  font-family: "Poppins", sans-serif;
+  color: #f4ede1;
+  background: #14102a;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  scroll-behavior: smooth;
+  color-scheme: dark;
+  --night: #14102a;
+  --night-soft: #1e1838;
+  --night-mid: #241d44;
+  --gold: #e2b867;
+  --gold-dark: #8a6420;
+  --lavender: #b9a4e8;
+  --text: #f4ede1;
+  --muted: #b9b0cc;
+  --muted-light: #d6cee6;
+  --line: #2e2654;
+  --line-light: #3b2e6b;
+  --cream: #f6f0e6;
+  --cream-text: #2a2140;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--night);
+  color: var(--text);
+  font-size: clamp(0.75rem, 1.0417vw, 1.125rem);
+}
+
+a {
+  color: var(--gold);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: #f4d894;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  color: inherit;
+  transition: transform 0.5s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  margin-top: 0;
+}
+
+.container {
+  width: min(1240px, calc(100% - 64px));
+  margin-inline: auto;
+}
+
+.section {
+  padding: 120px 0;
+}
+
+.eyebrow {
+  margin: 0 0 14px;
+  color: var(--gold);
+  font-size: clamp(0.65rem, 0.9028vw, 0.975rem);
+  font-weight: 400;
+  letter-spacing: 0.32em;
+  line-height: 1.5;
+}
+
+h2 {
+  margin: 0;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 400;
+  line-height: 1.05;
+}
+
+h2 em,
+.hero h1 em {
+  color: var(--gold);
+  font-weight: 500;
+}
+
+.section-title {
+  max-width: 620px;
+  margin-bottom: 56px;
+}
+
+.section-title.center {
+  margin-inline: auto;
+  text-align: center;
+}
+
+.section-title h2 {
+  margin-bottom: 16px;
+}
+
+.section-title > p:not(.eyebrow) {
+  max-width: 540px;
+  margin: 0;
+  color: var(--muted);
+  font-size: clamp(0.75rem, 1.0417vw, 1.125rem);
+  line-height: 1.8;
+}
+
+.btn {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 26px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: clamp(0.7rem, 0.9722vw, 1.05rem);
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-align: center;
+  transition: filter 0.2s ease, transform 0.5s ease, background 0.2s ease;
+}
+
+.btn:hover {
+  filter: brightness(1.08);
+  transform: translateY(-2px);
+}
+
+.btn-gold {
+  background: var(--gold);
+  color: #1b1530;
+}
+
+.btn-outline {
+  border-color: #5a4c8a;
+  color: var(--text);
+}
+
+.btn-outline-light {
+  border-color: #1b1530;
+  color: #1b1530;
+}
+
+.text-link {
+  color: var(--gold);
+  font-size: clamp(0.7rem, 0.9722vw, 1.05rem);
+  letter-spacing: 0.06em;
+}
+
+.text-link:hover {
+  color: #f4d894;
+}
+
+.tile {
+  transition: transform 0.5s ease;
+}
+
+.tile:hover {
+  transform: translateY(-4px);
+}
+

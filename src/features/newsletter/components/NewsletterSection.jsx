@@ -12,7 +12,7 @@ export function NewsletterSection() {
 
   return (
     <section className="newsletter">
-      <Container>
+      <Container className="grid grid-cols-2 items-center gap-8">
         <div>
           <h2>Your monthly <em>number</em>, in your inbox</h2>
           <p>A short guide to the month's universal number, plus first access to circles and workshops.</p>

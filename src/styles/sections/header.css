@@ -1,0 +1,96 @@
+/* Header */
+.site-header {
+  position: relative;
+  z-index: 20;
+  padding: 20px 10px;
+}
+
+.nav-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.brand {
+  position: relative;
+  display: flex;
+  min-width: max-content;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 56px;
+  color: var(--text);
+  line-height: 1;
+}
+
+.brand:hover {
+  color: var(--text);
+}
+
+.brand-mark {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  overflow: visible;
+  transform: translateY(-50%);
+}
+
+.brand-mark circle {
+  fill: none;
+  stroke: var(--gold);
+  stroke-width: 1.2;
+}
+
+.brand-mark circle:nth-child(2) {
+  opacity: 0.6;
+  stroke-width: 0.8;
+}
+
+.brand-mark .brand-mark-center {
+  fill: var(--gold);
+  stroke: none;
+}
+
+.brand-name {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(1.4rem, 1.9444vw, 2.1rem);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+}
+
+.brand-subtitle {
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: clamp(0.5rem, 0.6944vw, 0.75rem);
+  letter-spacing: 0.2em;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.nav-links a {
+  color: var(--muted-light);
+  font-size: clamp(0.7rem, 0.9722vw, 1.05rem);
+  letter-spacing: 0.04em;
+}
+
+.nav-links a:hover {
+  color: var(--gold);
+}
+
+.nav-action .btn {
+  min-height: 46px;
+  padding: 12px 24px;
+}
+
+.menu-toggle {
+  display: none;
+  padding: 6px;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+

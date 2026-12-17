@@ -3,7 +3,7 @@ import { Container } from "@/components/atoms/Container";
 export function AboutSection() {
   return (
     <section id="about" className="section about-section">
-      <Container>
+      <Container className="grid grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] items-center gap-16">
         <div className="about-art"><span>[ PORTRAIT OF THE HEALER ]</span></div>
         <div className="about-copy">
           <p className="eyebrow">MEET YOUR GUIDE</p>

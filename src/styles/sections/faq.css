@@ -1,0 +1,103 @@
+/* FAQ */
+.faq-section {
+  padding-top: 0;
+  /* background: var(--night); */
+}
+
+.faq-content h2 {
+  margin-bottom: 20px;
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+}
+
+.faq-list {
+  border-top: 1px solid var(--line);
+}
+
+.faq-item {
+  border-bottom: 1px solid var(--line);
+}
+
+.faq-item button {
+  display: flex;
+  width: 100%;
+  min-height: 72px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 22px 0;
+  border: 0;
+  background: none;
+  color: var(--text);
+  cursor: pointer;
+  font-size: clamp(0.9rem, 1.25vw, 1.35rem);
+  font-weight: 500;
+  text-align: left;
+}
+
+.faq-item button svg {
+  width: 20px;
+  flex-shrink: 0;
+  color: var(--gold);
+}
+
+.faq-item > p {
+  max-width: 680px;
+  margin: -4px 0 22px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.prep-card {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  border: 1px solid var(--line-light);
+  border-radius: 28px;
+  padding: 36px;
+  background: var(--night-soft);
+}
+
+.prep-card > h3 {
+  margin: 0;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(1.5rem, 2.0833vw, 2.25rem);
+  font-weight: 500;
+}
+
+.prep-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.prep-step > span {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--gold);
+  color: #1b1530;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(1.1rem, 1.5278vw, 1.65rem);
+}
+
+.prep-step h4 {
+  margin: 0 0 4px;
+  font-size: clamp(0.85rem, 1.1806vw, 1.275rem);
+  font-weight: 500;
+}
+
+.prep-step p {
+  margin: 0;
+  color: var(--muted);
+  font-size: clamp(0.75rem, 1.0417vw, 1.125rem);
+  line-height: 1.6;
+}
+
+.prep-card > a {
+  font-size: clamp(0.7rem, 0.9722vw, 1.05rem);
+  letter-spacing: 0.04em;
+}
+

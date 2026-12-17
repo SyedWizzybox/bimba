@@ -1,0 +1,68 @@
+/* Footer and floating chat */
+.site-footer {
+  /* border-top: 1px solid #2c2450; */
+  padding: 56px 0 40px;
+  background: var(--night);
+}
+
+.footer-grid > div:first-child {
+  max-width: 320px;
+}
+
+.footer-grid p {
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: clamp(0.75rem, 1.0417vw, 1.125rem);
+  line-height: 1.6;
+}
+
+.footer-grid b {
+  color: var(--gold);
+  font-size: clamp(0.8rem, 0.8333vw, 1rem);
+  font-weight: 400;
+  letter-spacing: 0.2em;
+}
+
+.footer-grid a:not(.brand) {
+  color: var(--muted-light);
+}
+
+.copyright {
+  border-top: 1px solid #2c2450;
+  padding-top: 20px;
+  color: #8f86a6;
+  font-size: clamp(0.65rem, 0.9028vw, 0.975rem);
+}
+
+.chat-button {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-radius: 999px;
+  padding: 14px 20px;
+  background: var(--gold);
+  color: #ffffff;
+  font-size: clamp(0.75rem, 1.0417vw, 1.125rem);
+  font-weight: 500;
+  transition: transform .5s;
+}
+
+.chat-button:hover {
+  transform: translate(0px,-5px);
+   color: #ffffff;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+

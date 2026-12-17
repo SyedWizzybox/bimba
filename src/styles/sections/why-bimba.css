@@ -1,0 +1,48 @@
+/* Why Bimba */
+.why-section {
+  padding-bottom: 0;
+  background: var(--night);
+}
+
+.why-intro > p:not(.eyebrow) {
+  margin: 0 0 32px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.why-intro h2 {
+  margin-bottom: 20px;
+}
+
+.reason-grid {
+  gap: 1px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  background: var(--line);
+}
+
+.reason-grid article {
+  padding: 28px;
+  background: var(--night);
+}
+
+.reason-grid article > span {
+  color: var(--gold);
+  font-family: "Playfair Display", serif;
+  font-size: clamp(2rem, 2.7778vw, 3rem);
+}
+
+.reason-grid h3 {
+  margin: 10px 0 8px;
+  font-size: clamp(0.95rem, 1.3194vw, 1.425rem);
+  font-weight: 500;
+}
+
+.reason-grid p {
+  margin: 0;
+  color: var(--muted);
+  font-size: clamp(0.75rem, 1.0417vw, 1.125rem);
+  line-height: 1.6;
+}
+

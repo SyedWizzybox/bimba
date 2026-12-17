@@ -1,0 +1,134 @@
+/* Shared section and container spacing */
+.container,
+.site-header .container,
+.site-footer .container,
+main > section > .container,
+main > .marquee > .container {
+  padding: 0;
+  background: transparent;
+}
+
+main > section[class],
+main > section:not([class]) {
+  margin-bottom: 80px;
+  padding: 50px;
+  background: #fff6eb;
+}
+
+
+.reason-grid article {
+  border: 0;
+  border-top: 4px solid #704214;
+  border-radius: 10px;
+  padding: 22px 18px 20px;
+  background: #e7d5b2;
+  box-shadow: none;
+  color: #243247;
+  transition: transform .4s;
+}
+
+.reason-grid article:hover {
+  transform: translate(10px);
+}
+.reason-grid article > .ic
+{
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #3a2418;
+  color: var(--gold);
+  display: grid;
+  place-items: center;
+  margin-bottom: 18px;
+  transition: background .3s, color .3s, transform .4s;
+}
+
+.reason-grid article:hover > .ic
+{
+  background:var(--gold) ;
+  color: #3a2418;
+  transform: rotate(-8deg) scale(1.08);
+}
+.reason-grid article > span {
+  display: inline-flex;
+  margin-bottom: 8px;
+  font-size: 0;
+  line-height: 1;
+}
+
+.reason-grid h3 {
+  color: #243247;
+}
+
+.reason-grid p {
+  color: #526171;
+}
+
+.footer-social-links {
+  display: grid;
+  justify-items: start;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.footer-social-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.footer-social-links .whatsapp
+{
+  color: rgb(3, 204, 3);
+}
+.footer-social-links .instagram
+{
+  color: rgb(157, 5, 103);
+}
+@media (max-width: 760px) {
+  .site-footer .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    text-align: center;
+  }
+
+  .site-footer .footer-grid > .footer-brand {
+    grid-column: auto;
+    max-width: none;
+    margin-inline: auto;
+  }
+
+  .site-footer .footer-grid > .footer-column {
+    text-align: center;
+  }
+
+  .site-footer .footer-brand-link {
+    width: fit-content;
+    min-width: 0;
+    align-items: center;
+    margin-inline: auto;
+    padding-left: 0;
+  }
+
+  .site-footer .footer-grid p {
+    margin-inline: auto;
+  }
+
+  .footer-social-links {
+    justify-items: center;
+  }
+
+  .site-footer .copyright {
+    text-align: center;
+  }
+}
+
+@media (max-width: 430px) {
+  .site-footer {
+    padding: 40px 0 28px;
+  }
+
+  .site-footer .footer-grid {
+    gap: 24px;
+    padding-bottom: 32px;
+  }
+}

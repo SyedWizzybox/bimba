@@ -9,10 +9,26 @@ export function TestimonialsSection() {
           <p className="eyebrow">STORIES OF RETURNING</p>
           <h2>Words from our circle</h2>
         </div>
-        <div className="quotes-grid">
-          {quotes.map(([quote, initial, name, meta]) => (
-            <TestimonialCard key={meta} quote={quote} initial={initial} name={name} meta={meta} />
-          ))}
+        <div className="quotes-grid" role="region" aria-label="Client testimonials">
+          <div className="quotes-track">
+            {[false, true].map((isDuplicate) => (
+              <div
+                className="quotes-group"
+                aria-hidden={isDuplicate}
+                key={isDuplicate ? "duplicate" : "testimonials"}
+              >
+                {quotes.map(([quote, initial, name, meta]) => (
+                  <TestimonialCard
+                    key={`${isDuplicate ? "duplicate-" : ""}${meta}`}
+                    quote={quote}
+                    initial={initial}
+                    name={name}
+                    meta={meta}
+                  />
+                ))}
+              </div>
+            ))}
+          </div>
         </div>
       </Container>
     </section>

@@ -1,0 +1,31 @@
+/* Intro strip */
+.marquee {
+  border-top: 1px solid #2c2450;
+  border-bottom: 1px solid #2c2450;
+  padding: 28px 0;
+  color: var(--muted);
+  font-family: "Playfair Display", serif;
+  font-size: clamp(1.2rem, 1.6667vw, 1.8rem);
+  font-style: italic;
+}
+
+.marquee .container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 20px;
+}
+
+.marquee-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.marquee i {
+  color: var(--gold);
+  font-size: clamp(0.7rem, 0.9722vw, 1.05rem);
+  font-style: normal;
+}
+

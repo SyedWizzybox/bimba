@@ -1,0 +1,107 @@
+/* Numerology */
+.numerology-section {
+  position: relative;
+  overflow: hidden;
+  background: var(--night);
+}
+
+.numerology-box {
+  margin: 0 auto;
+  /* border: 1px solid var(--line-light); */
+  border-radius: 40px;
+  padding: clamp(24px, 4vw, 48px);
+  background: var(--night-soft);
+}
+
+.number-form .eyebrow {
+  margin-bottom: 14px;
+}
+
+.number-form h2 {
+  margin-bottom: 18px;
+  font-size: clamp(2.375rem, 4.5vw, 3.5rem);
+}
+
+.number-intro {
+  margin: 0 0 32px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.number-form form > label {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--muted-light);
+  font-size: clamp(0.65rem, 0.9028vw, 0.975rem);
+  letter-spacing: 0.14em;
+}
+
+.number-input-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.number-input-row input,
+.newsletter input {
+  min-height: 54px;
+  border: 1px solid #5a4c8a;
+  background: var(--night);
+  color: var(--text);
+  font-size: clamp(0.8rem, 1.1111vw, 1.2rem);
+}
+
+.number-input-row input {
+  min-width: 220px;
+  flex: 1 1 220px;
+  border-radius: 16px;
+  padding: 0 18px;
+  color-scheme: dark;
+}
+
+.number-result-panel {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  text-align: center;
+}
+
+.number-orbit {
+  display: grid;
+  width: 220px;
+  height: 220px;
+  place-items: center;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  box-shadow: 0 0 0 18px #241d44, 0 0 0 19px var(--line-light);
+}
+
+.number-orbit span {
+  color: var(--gold);
+  font-family: "Playfair Display", serif;
+  font-size: clamp(5.6rem, 7.7778vw, 8.4rem);
+  line-height: 1;
+}
+
+.number-result-panel h3 {
+  margin: 20px 0 0;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(1.6rem, 2.2222vw, 2.4rem);
+  font-weight: 500;
+}
+
+.number-result-panel p {
+  max-width: 340px;
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+.number-result-panel a {
+  margin-top: 8px;
+  font-size: clamp(0.7rem, 0.9722vw, 1.05rem);
+  letter-spacing: 0.06em;
+}
+

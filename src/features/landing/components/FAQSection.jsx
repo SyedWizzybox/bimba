@@ -12,7 +12,7 @@ export function FAQSection() {
   return (
     <section id="faq" className="section faq-section">
       <Container>
-        <div className="faq-layout">
+        <div className="faq-layout grid grid-cols-[minmax(0,1.3fr)_minmax(320px,0.7fr)] items-start gap-14">
           <div className="faq-content">
             <p className="eyebrow">QUESTIONS</p>
             <h2>Before you <em>arrive</em></h2>

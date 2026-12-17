@@ -4,7 +4,7 @@ import { Button } from "@/components/atoms/Button";
 export function PricingCard({ item }) {
   return (
     <article className={`price-card ${item.featured ? "featured" : ""}`}>
-      {item.featured && <span className="popular">MOST LOVED</span>}
+      {/* {item.featured && <span className="popular">MOST LOVED</span>} */}
       <h3>{item.title}</h3>
       <p>{item.subtitle}</p>
       <div className="price-block">

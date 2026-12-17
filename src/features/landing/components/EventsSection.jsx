@@ -12,7 +12,7 @@ export function EventsSection() {
   return (
     <section id="events" className="section events-section">
       <Container>
-        <div className="events-layout">
+        <div className="events-layout grid grid-cols-[minmax(0,1.5fr)_minmax(320px,1fr)] gap-14">
           <div className="events-column">
             <p className="eyebrow">UPCOMING CIRCLES</p>
             <h2>Gather &amp; <em>resonate</em></h2>
