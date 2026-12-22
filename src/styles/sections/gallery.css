@@ -62,7 +62,7 @@
   left: 0;
   padding: 48px 24px 20px;
   background: linear-gradient(transparent, #14102a);
-  color: var(--text);
+  color: #ffffff;
   font-family: "Playfair Display", serif;
   font-size: clamp(1.3rem, 1.8056vw, 1.95rem);
 }

@@ -46,11 +46,12 @@
   }
 
   .price-card {
-    padding: 28px;
+    padding: 5%;
   }
 }
 
 @media (max-width: 760px) {
+
   .container {
     width: min(100% - 36px, 560px);
   }
@@ -102,7 +103,8 @@
   }
 
   .hero h1 {
-    font-size: clamp(3.5rem, 14vw, 4.75rem);
+    font-size: clamp(2.5rem, 14vw, 4.75rem);
+    text-align: center;
   }
 
   .hero-lede {
@@ -111,8 +113,19 @@
 
   .hero-actions {
     margin-top: 28px;
+    justify-content: center;
   }
 
+  .hero-actions  .btn{
+    width: 65%;
+    padding: 18px 5px;
+    font-size: 3vw;
+   }
+
+  .hero-copy .eyebrow {
+    font-size: clamp(0.64rem, 1.028vw, 0.975rem);
+    text-align: center;
+  }
   .hero-art {
     grid-template-rows: repeat(2, 180px);
   }
@@ -156,16 +169,40 @@
   }
 
   .quotes-track {
-    width: 600%;
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-top: 5px;
+    animation: none;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
   }
 
   .quotes-group {
-    flex-basis: 50%;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    display: flex;
   }
 
-  .service-card {
+  .quote-card {
+    flex: 0 0 100%;
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+  }
+
+  .quotes-grid {
+    padding-top: 0;
+  }
+
+  .quotes-track::-webkit-scrollbar {
+    display: none;
+  }
+
+  .service-card,
+  .price-card {
     min-height: 0;
+    padding: 5%;
+    gap: 5px;
   }
 
   .benefits-section > .container,
@@ -188,11 +225,24 @@
   }
 
   .benefit-grid {
-    gap: 24px 18px;
+    grid-template-columns: 1fr;
+    gap: 24px;
   }
 
   .why-section {
     padding-bottom: 0;
+  }
+
+  .why-intro {
+    position: static;
+  }
+
+  .why-intro h2 {
+    font-size: clamp(2.5rem, 3.5vw, 6rem);;
+  }
+
+  .events-column {
+    position: static;
   }
 
   .reason-grid {
@@ -207,8 +257,23 @@
     padding: 24px 20px;
   }
 
-  .number-result-panel {
-    padding: 10px 0;
+  .number-form h2 {
+  font-size: clamp(2rem, 2vw, 3.5rem);
+}
+  .numerology-fields {
+    grid-template-columns: 1fr;
+  }
+
+  .numerology-form .form-field input {
+    font-size: 16px;
+  }
+
+  .numerology-form .form-field input[type="date"] {
+    padding-inline: 8px;
+  }
+
+  .numerology-box {
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .pricing-section {
@@ -273,6 +338,14 @@
     height: 380px;
   }
 
+  .credentials {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .credentials img {
+    height: 140px;
+  }
+
   .process-grid {
     grid-template-columns: 1fr;
     gap: 28px;
@@ -308,11 +381,12 @@
   .chat-button {
     right: 16px;
     bottom: 16px;
-    padding: 13px 16px;
+    padding: 10px;
   }
 }
 
 @media (max-width: 430px) {
+
   .container {
     width: calc(100% - 32px);
   }
@@ -352,10 +426,6 @@
     font-size: clamp(0.45rem, 0.625vw, 0.675rem);
   }
 
-  .benefit-grid {
-    grid-template-columns: 1fr;
-  }
-
   .gallery-grid {
     grid-auto-rows: 145px;
     gap: 10px;
@@ -364,10 +434,6 @@
   .gallery-grid figcaption {
     padding: 40px 14px 14px;
     font-size: clamp(1rem, 1.3889vw, 1.5rem);
-  }
-
-  .number-input-row input {
-    min-width: 100%;
   }
 
   .booking-actions {

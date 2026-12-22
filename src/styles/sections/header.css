@@ -27,6 +27,48 @@
   color: var(--text);
 }
 
+.brand-logo {
+  display: block;
+  flex: 0 0 auto;
+  width: clamp(120px, 15vw, 180px);
+  min-width: 0;
+  padding-left: 0;
+  line-height: 0;
+}
+
+.brand-logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.brand-logo .center-type,
+.brand-logo .tagline {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  transform: translateY(-50%);
+  line-height: 1;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.brand-logo .center-type {
+  top: 120%;
+  color: #4b2d62;
+  font-size: clamp(7px, 0.7vw, 10px);
+  letter-spacing: 0.1em;
+  left: 17%;
+}
+
+.brand-logo .tagline {
+  top: 78%;
+  color: #986411;
+  font-size: clamp(5px, 0.53vw, 7px);
+  letter-spacing: 0.08em;
+}
+
 .brand-mark {
   position: absolute;
   top: 50%;

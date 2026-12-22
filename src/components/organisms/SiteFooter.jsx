@@ -1,21 +1,21 @@
 import { FaInstagram, FaWhatsapp } from "react-icons/fa6";
 import { Container } from "@/components/atoms/Container";
+import { whatsappUrl } from "@/utils/whatsapp";
+import brandLogo from "../../assets/brand logo.png";
 
 export function SiteFooter() {
   const instagramUrl = import.meta.env.VITE_INSTA_URL;
-  const whatsappDigits = (import.meta.env.VITE_WHATSAPP_NUMBER || "").replace(/\D/g, "");
-  const whatsappNumber = whatsappDigits.length === 10 ? `91${whatsappDigits}` : whatsappDigits;
-  const whatsappUrl = whatsappNumber ? `https://wa.me/${whatsappNumber}` : "";
 
   return (
     <footer className="site-footer">
       <Container>
         <div className="footer-grid grid grid-cols-3 gap-10 pb-12">
           <div className="footer-brand">
-            <a className="brand footer-brand-link" href="#top">
-              <span className="brand-name">BIMBA</span>
-              <span className="brand-subtitle">WELLNESS &amp; HEALING</span>
-            </a>
+            <a className="brand brand-logo" href="#top" aria-label="Bimba Wellness and Healing home">
+            <img src={brandLogo} alt="" />
+            <span className="center-type">HOLISTIC CENTRE</span>
+            {/* <span className="tagline">HEAL. REALIGN. AWAKEN.</span> */}
+          </a>
             <p>Wellness &amp; Healing Center. Sound healing and numerology for a clearer, calmer you.</p>
           </div>
           <div className="footer-column">

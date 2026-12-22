@@ -29,8 +29,8 @@ export function HomePage() {
       <AboutSection />
       <ProcessSection />
       <FAQSection />
-      <BookingSection />
-      <NewsletterSection />
+      {/* <BookingSection /> */}
+      {/* <NewsletterSection /> */}
     </>
   );
 }

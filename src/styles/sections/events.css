@@ -4,6 +4,12 @@
   background: var(--night);
 }
 
+.events-column {
+  position: sticky;
+  top: 120px;
+  align-self: start;
+}
+
 .events-column h2,
 .learning > h2 {
   margin: 0 0 20px;

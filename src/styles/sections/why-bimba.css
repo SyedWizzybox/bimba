@@ -4,6 +4,12 @@
   background: var(--night);
 }
 
+.why-intro {
+  position: sticky;
+  top: 120px;
+  align-self: start;
+}
+
 .why-intro > p:not(.eyebrow) {
   margin: 0 0 32px;
   color: var(--muted);

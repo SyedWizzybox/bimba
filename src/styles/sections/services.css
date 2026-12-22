@@ -2,6 +2,13 @@
 .services-section {
   background: var(--night);
 }
+.services-section h2
+{
+  font-size: clamp(3.25rem, 3.6vw, 6rem);
+  font-weight: 400;
+  letter-spacing: -0.72px;
+  line-height: 0.98;
+}
 
 .services-heading > div {
   max-width: 620px;
@@ -18,11 +25,16 @@
   display: flex;
   min-height: 300px;
   flex-direction: column;
-  gap: 18px;
+  gap: 10px;
   border: 1px solid var(--line);
   border-radius: 28px;
-  padding: 32px;
+  padding: 5%;
   background: var(--night-soft);
+  color: var(--text);
+}
+
+.service-card:hover {
+  color: var(--text);
 }
 
 .service-card-top {
@@ -51,6 +63,13 @@
   font-size: clamp(0.6rem, 0.8333vw, 0.9rem);
   letter-spacing: 0.18em;
 }
+.services h2
+{
+  font-size: clamp(3.25rem, 3.6vw, 6rem);
+  font-weight: 400;
+  letter-spacing: -0.72px;
+  line-height: 0.98;
+}
 
 .service-card h3 {
   margin: 0;
@@ -78,6 +97,79 @@
 }
 
 .card-bottom > span {
+  color: var(--muted-light);
+}
+
+.service-card-details {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.service-price {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #f2c56b;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.services-more {
+  display: flex;
+  justify-content: center;
+  margin-top: 44px;
+}
+
+.services-more .btn {
+  gap: 10px;
+}
+
+.services-list-page h1,
+.service-detail-card h1 {
+  margin: 0;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(2.6rem, 5vw, 5rem);
+  font-weight: 400;
+  line-height: 1.05;
+}
+
+.services-list-page h1 em {
+  color: var(--gold);
+}
+
+.services-back-link {
+  display: inline-flex;
+  margin-top: 36px;
+}
+
+.service-detail-card {
+  max-width: 860px;
+  margin: 0 auto;
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  padding: clamp(28px, 6vw, 72px);
+  background: var(--night-soft);
+}
+
+.service-detail-card .services-back-link {
+  margin: 0 0 44px;
+}
+
+.service-detail-card h1 {
+  margin-bottom: 24px;
+}
+
+.service-detail-description {
+  max-width: 680px;
+  margin: 0 0 24px;
+  color: var(--muted);
+  font-size: clamp(1rem, 1.4vw, 1.25rem);
+  line-height: 1.8;
+}
+
+.service-detail-duration {
+  margin-bottom: 28px;
   color: var(--muted-light);
 }
 

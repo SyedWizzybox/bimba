@@ -4,6 +4,17 @@ import { Button } from "@/components/atoms/Button";
 export function HeroSection() {
   return (
     <section id="top" className="hero">
+      <div className="hero-video-background" aria-hidden="true">
+        <iframe
+          title="Bimba Wellness background video"
+          src="https://www.youtube-nocookie.com/embed/D_Zm2yAcOB4?autoplay=1&mute=1&controls=0&loop=1&playlist=D_Zm2yAcOB4&playsinline=1&rel=0&modestbranding=1&start=0&end=30"
+          allow="autoplay; encrypted-media; picture-in-picture"
+          referrerPolicy="strict-origin-when-cross-origin"
+          tabIndex={-1}
+        />
+      </div>
+      {/* Video opacity */}
+      <div className="hero-video-overlay" aria-hidden="true" />
       <svg className="hero-rings" viewBox="0 0 800 800" aria-hidden="true">
         <circle className="ring" cx="400" cy="400" r="300" />
         <circle className="ring ring-purple" cx="400" cy="400" r="300" />
@@ -15,16 +26,24 @@ export function HeroSection() {
         <div className="hero-grid">
           <div className="hero-copy">
             <p className="eyebrow">SOUND HEALING · NUMEROLOGY · ENERGY WORK</p>
-            <h1>Return to the<br /><em>rhythm</em> within you.</h1>
+            <h1>
+              Return to the
+              <br />
+              <em>rhythm</em> within you.
+            </h1>
             <p className="hero-lede">
-              Bimba means <em>reflection</em>. Through the vibration of singing bowls, gongs and the quiet language of numbers, we help you see yourself clearly — and feel at home in your own frequency.
+              Bimba means <em>reflection</em>. Through the vibration of singing
+              bowls, gongs and the quiet language of numbers, we help you see
+              yourself clearly — and feel at home in your own frequency.
             </p>
             <div className="hero-actions">
-              <Button href="#book">Book your first sound bath</Button>
-              <a className="btn btn-outline" href="#numerology">Find your life path number →</a>
+              <Button>Book your first sound bath</Button>
+              <a className="btn btn-outline" href="#numerology">
+                Find your life path number →
+              </a>
             </div>
           </div>
-          <div className="hero-art">
+          {/* <div className="hero-art">
             <div className="hero-image">
               <svg className="bowl-illustration" viewBox="0 0 200 200" aria-hidden="true">
                 <ellipse cx="100" cy="150" rx="80" ry="14" />
@@ -45,7 +64,7 @@ export function HeroSection() {
               <strong>7</strong>
               <span>THE SEEKER</span>
             </div>
-          </div>
+          </div> */}
         </div>
       </Container>
     </section>
