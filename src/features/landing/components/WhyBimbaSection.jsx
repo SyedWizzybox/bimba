@@ -13,7 +13,7 @@ export function WhyBimbaSection() {
           <p className="eyebrow">WHY BIMBA</p>
           <h2>Why people <em>choose</em> to heal with us</h2>
           <p>Every session is shaped around you — your energy, your numbers, your intention. No scripts, no rush.</p>
-          <Button href="#book">Begin your journey</Button>
+          <Button>Begin your journey</Button>
         </div>
         <div className="reason-grid grid grid-cols-2">
           {reasons.map(([title, desc], index) => {

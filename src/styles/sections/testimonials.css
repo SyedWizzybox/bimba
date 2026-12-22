@@ -20,6 +20,7 @@
 
 .quotes-grid {
   overflow: hidden;
+  padding-top: 5px;
 }
 
 .quotes-track {
@@ -48,15 +49,37 @@
 }
 
 .quote-card {
+  position: relative;
   display: flex;
   flex-direction: column;
-  gap: 24px;
+  gap: 10px;
   margin: 0;
-  border-radius: 28px;
-  padding: 36px;
+  padding: 5%;
+  padding-left: calc(5% + 6px); /* Clears the 6px bar cleanly */
   background: #fff;
+  border: 1px solid #e6dccb;
   box-shadow: 0 1px 0 #e6dccb;
+  border-radius: .2rem 0 0 .2rem;
+  transition: transform 0.5s ease;
 }
+
+.quote-card::before {
+  content: "";
+  position: absolute;
+  left: -1px;        /* Sits flush over the card's left border */
+  top: 0px;         /* Pulled inside from the top */
+  bottom: 0px;      /* Pulled inside from the bottom */
+  width: 6px;
+  background: #704214;
+  border-radius: 0 4px 4px 0;
+}
+
+
+.quote-card:hover
+{
+  transform: translateY(-4px);
+}
+
 
 .quote-mark {
   color: #c79a4b;
@@ -65,12 +88,13 @@
   line-height: 0.5;
 }
 
-.quote-card blockquote {
+.stories-section .quote-card blockquote {
   flex-grow: 1;
   margin: 0;
   font-family: "Playfair Display", serif;
-  font-size: clamp(1.2rem, 1.6667vw, 1.8rem);
+  font-size: clamp(1rem, 0.667vw, 1.8rem);
   line-height: 1.4;
+  color: #1b1b1b;
 }
 
 .person {
@@ -95,9 +119,19 @@
   font-weight: 400;
 }
 
+.stories-section .quote-card .person > b {
+  background: #f3e7d2;
+  color: #302218;
+}
+
 .person > span {
   display: flex;
   flex-direction: column;
+}
+
+.stories-section .quote-card .person strong,
+.stories-section .quote-card .person small {
+  color: #302820;
 }
 
 .person strong {

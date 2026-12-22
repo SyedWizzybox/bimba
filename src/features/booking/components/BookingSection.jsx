@@ -15,8 +15,8 @@ export function BookingSection() {
             <p>Book a free 15-minute discovery call and we'll find the practice that fits you.</p>
           </div>
           <div className="booking-actions">
-            <Button href={import.meta.env.VITE_BOOKING_URL || "mailto:hello@bimba.example"}>Book a free call</Button>
-            <Button href={`https://wa.me/${import.meta.env.VITE_WHATSAPP_NUMBER || ""}`} variant="outline-light">WhatsApp us</Button>
+            <Button>Book a free call</Button>
+            <Button variant="outline-light">WhatsApp us</Button>
           </div>
         </div>
       </Container>

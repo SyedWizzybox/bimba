@@ -1,4 +1,4 @@
-const practices = ["Singing bowls", "Gong baths", "Chakra tuning", "Life path readings", "Name numerology"];
+const practices = ["Numerology", "Past Life Regression Therapy","Energy Healing", "Sound Therapy", "Dance Therapy","Chakra Healing","Manifestation","Switch Words","Guided Manifestation", "Guided Meditation","Switch Codes","GenZ Solace","Sigil","Colours"];
 
 export function MarqueeStrip() {
   return (

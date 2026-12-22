@@ -1,5 +1,6 @@
 import { Container } from "@/components/atoms/Container";
 import { FAQItem } from "@/components/molecules/FAQItem";
+import { whatsappUrl } from "@/utils/whatsapp";
 import { faqs } from "../data/content";
 
 const preparation = [
@@ -26,7 +27,13 @@ export function FAQSection() {
                 <div><h4>{title}</h4><p>{description}</p></div>
               </div>
             ))}
-            <a href="#book">Still unsure? Ask us on WhatsApp →</a>
+            <a
+              href={whatsappUrl || "#book"}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Still unsure? Ask us on WhatsApp →
+            </a>
           </aside>
         </div>
       </Container>

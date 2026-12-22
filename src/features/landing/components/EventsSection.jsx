@@ -1,5 +1,6 @@
 import { Container } from "@/components/atoms/Container";
 import { EventCard } from "@/components/molecules/EventCard";
+import { whatsappUrl } from "@/utils/whatsapp";
 import { events } from "../data/content";
 
 const learning = [
@@ -17,7 +18,14 @@ export function EventsSection() {
             <p className="eyebrow">UPCOMING CIRCLES</p>
             <h2>Gather &amp; <em>resonate</em></h2>
             <div className="events-list">{events.map((event) => <EventCard key={event.title} event={event} />)}</div>
-            <a className="events-calendar-link" href="#book">See the full calendar →</a>
+            <a
+              className="events-calendar-link"
+              href={whatsappUrl || "#book"}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              See the full calendar →
+            </a>
           </div>
           <div className="learning">
             <p className="eyebrow">LEARN WITH BIMBA</p>
@@ -28,7 +36,16 @@ export function EventsSection() {
                   <span>{tag}</span>
                   <h3>{title}</h3>
                   <p>{description}</p>
-                  <div><small>{meta}</small><a href="#book">Enquire →</a></div>
+                  <div>
+                    <small>{meta}</small>
+                    <a
+                      href={whatsappUrl || "#book"}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Enquire →
+                    </a>
+                  </div>
                 </article>
               ))}
             </div>

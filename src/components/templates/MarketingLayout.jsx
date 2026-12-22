@@ -1,9 +1,30 @@
-import { Outlet } from "react-router-dom";
-import { MessageCircle } from "lucide-react";
+import { useEffect } from "react";
+import { Outlet, useLocation } from "react-router-dom";
+import { FaWhatsapp } from "react-icons/fa6";
 import { SiteHeader } from "@/components/organisms/SiteHeader";
 import { SiteFooter } from "@/components/organisms/SiteFooter";
+import { whatsappUrl } from "@/utils/whatsapp";
+
 export function MarketingLayout() {
-  const whatsappNumber = import.meta.env.VITE_WHATSAPP_NUMBER;
+  const location = useLocation();
+
+  useEffect(() => {
+    if (!location.hash) {
+      window.scrollTo({ top: 0, behavior: "auto" });
+      return;
+    }
+
+    const sectionId = decodeURIComponent(location.hash.slice(1));
+    const frameId = window.requestAnimationFrame(() => {
+      document.getElementById(sectionId)?.scrollIntoView({
+        behavior: "smooth",
+        block: "start",
+      });
+    });
+
+    return () => window.cancelAnimationFrame(frameId);
+  }, [location.pathname, location.hash]);
+
   return (
     <>
       <SiteHeader />
@@ -13,10 +34,12 @@ export function MarketingLayout() {
       <SiteFooter />
       <a
         className="chat-button"
-        href={whatsappNumber ? `https://wa.me/${whatsappNumber}` : "#book"}
+        href={whatsappUrl || "#book"}
+        target="_blank"
+        rel="noopener noreferrer"
         aria-label="Chat with Bimba on WhatsApp"
       >
-        <MessageCircle size={22} aria-hidden="true" />
+        <FaWhatsapp size={28} aria-hidden="true" />
         <span>Chat with us</span>
       </a>
     </>

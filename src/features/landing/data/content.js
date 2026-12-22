@@ -1,130 +1,68 @@
-// export const services = [
-//   {
-//     number: "I",
-//     type: "SOUND",
-//     title: "Sound Therapy",
-//     description:
-//       "Lie back and be washed in layered tones of Himalayan singing bowls, chimes and drums for deep nervous-system rest.",
-//     duration: "60 min · [PRICE]",
-//   },
-//   {
-//     number: "II",
-//     type: "SOUND",
-//     title: "Sigil",
-//     description:
-//       "Powerful, enveloping gong waves that dissolve held tension and invite a meditative, dream-like state.",
-//     duration: "75 min · [PRICE]",
-//   },
-//   {
-//     number: "III",
-//     type: "ENERGY",
-//     title: "Chakra Healing",
-//     description:
-//       "A one-to-one session using bowls tuned to each chakra, placed on and around the body to restore flow.",
-//     duration: "60 min · [PRICE]",
-//   },
-//   {
-//     number: "IV",
-//     type: "NUMEROLOGY",
-//     title: "Past Life Regression Therapy",
-//     description:
-//       "Your complete numerology chart — life path, destiny, soul urge and personal year — explained in a calm session.",
-//     duration: "45 min · [PRICE]",
-//   },
-//   {
-//     number: "V",
-//     type: "NUMEROLOGY",
-//     title: "Numerology",
-//     description:
-//       "Align the vibration of your name, brand or baby name with your birth numbers, with suggested spellings.",
-//     duration: "Report + call · [PRICE]",
-//   },
-//   {
-//     number: "VI",
-//     type: "GROUPS",
-//     title: "Colours",
-//     description:
-//       "Full moon circles, workshops and calming sound sessions for teams, schools and retreats.",
-//     duration: "On request",
-//   },
-//   {
-//     number: "VII",
-//     type: "GROUPS",
-//     title: "Switch Codes",
-//     description:
-//       "Full moon circles, workshops and calming sound sessions for teams, schools and retreats.",
-//     duration: "On request",
-//   },
-//   {
-//     number: "VIII",
-//     type: "GROUPS",
-//     title: "Manifestation",
-//     description:
-//       "Full moon circles, workshops and calming sound sessions for teams, schools and retreats.",
-//     duration: "On request",
-//   },
-//   {
-//     number: "IX",
-//     type: "GROUPS",
-//     title: "GenZ Solace",
-//     description:
-//       "Full moon circles, workshops and calming sound sessions for teams, schools and retreats.",
-//     duration: "On request",
-//   },
-//   {
-//     number: "X",
-//     type: "GROUPS",
-//     title: "Energy Healing",
-//     description:
-//       "Full moon circles, workshops and calming sound sessions for teams, schools and retreats.",
-//     duration: "On request",
-//   },
-//   {
-//     number: "XI",
-//     type: "GROUPS",
-//     title: "Dance Therapy",
-//     description:
-//       "Full moon circles, workshops and calming sound sessions for teams, schools and retreats.",
-//     duration: "On request",
-//   },
-// ];
-
-
 export const services = [
   {
+    slug: "sound-therapy",
     number: "I",
-    type: "NUMEROLOGY",
-    title: "Numerology",
-    description:
-      "Discover the significance of your birth numbers through a personalized numerology reading covering your life path, destiny, soul urge and personal year, offering insights into your journey.",
-    duration: "Report + call · [PRICE]",
-  },
-  {
-    number: "II",
-    type: "HYPNOTHERAPY",
-    title: "Past Life Regression Therapy",
-    description:
-      "A guided regression experience using relaxation and visualization techniques to explore symbolic memories, uncover emotional patterns and gain deeper personal insights.",
-    duration: "45 min · [PRICE]",
-  },
-  {
-    number: "III",
-    type: "ENERGY",
-    title: "Energy Healing",
-    description:
-      "A calming holistic session incorporating gentle energy-focused practices to promote relaxation, emotional balance and a renewed sense of connection between mind and body.",
-    duration: "On request",
-  },
-  {
-    number: "IV",
     type: "SOUND",
     title: "Sound Therapy",
     description:
       "Immerse yourself in the soothing vibrations of Himalayan singing bowls, chimes and therapeutic instruments, creating a deeply relaxing experience that calms the mind and restores inner balance.",
-    duration: "60 min · [PRICE]",
+    duration: "45 min",
+    price: "2000",
   },
   {
-    number: "V",
+    slug: "numerology",
+    number: "II",
+    type: "NUMEROLOGY",
+    title: "Numerology",
+    description:
+      "Discover the significance of your birth numbers through a personalized numerology reading covering your life path, destiny, soul urge and personal year, offering insights into your journey.",
+    duration: "60 min",
+    price: "1001",
+  },
+{
+    slug: "chakra-healing",
+    number: "III",
+    type: "ENERGY",
+    title: "Chakra Healing",
+    description:
+      "A personalized energy-balancing session using chakra-focused techniques and healing bowls to encourage energetic harmony, emotional release and a deeper connection with yourself.",
+    duration: "60 min",
+    price: "1000",
+  },
+  {
+    slug: "manifestation",
+    number: "IV",
+    type: "MANIFESTATION",
+    title: "Manifestation",
+    description:
+      "Learn to align your intentions, thoughts and actions through guided visualization, affirmations and manifestation practices that help you create clarity around your personal goals.",
+    duration: "60 min",
+    price: "1000",
+  },
+  
+  {
+  slug: "guided-meditation",
+  number: "V",
+  type: "MEDITATION",
+  title: "Guided Meditation",
+  description:
+    "Reconnect with your inner calm through guided breathing, visualization and mindfulness practices designed to quiet the mind, release everyday stress and cultivate clarity, relaxation and emotional balance.",
+  duration: "60 min",
+  price: "1000",
+},
+{
+    slug: "past-life-regression-therapy",
+    number: "III",
+    type: "HYPNOTHERAPY",
+    title: "Past Life Regression Therapy",
+    description:
+      "A guided regression experience using relaxation and visualization techniques to explore symbolic memories, uncover emotional patterns and gain deeper personal insights.",
+    duration: "60 min",
+    price: "5000",
+  },
+  {
+    slug: "dance-therapy",
+    number: "VII",
     type: "MOVEMENT",
     title: "Dance Therapy",
     description:
@@ -132,22 +70,7 @@ export const services = [
     duration: "On request",
   },
   {
-    number: "VI",
-    type: "ENERGY",
-    title: "Chakra Healing",
-    description:
-      "A personalized energy-balancing session using chakra-focused techniques and healing bowls to encourage energetic harmony, emotional release and a deeper connection with yourself.",
-    duration: "60 min · [PRICE]",
-  },
-  {
-    number: "VII",
-    type: "MANIFESTATION",
-    title: "Manifestation",
-    description:
-      "Learn to align your intentions, thoughts and actions through guided visualization, affirmations and manifestation practices that help you create clarity around your personal goals.",
-    duration: "On request",
-  },
-  {
+    slug: "switch-words",
   number: "VIII",
   type: "MANIFESTATION",
   title: "Switch Words",
@@ -156,23 +79,8 @@ export const services = [
   duration: "On request",
 },
 {
-  number: "IX",
-  type: "MANIFESTATION",
-  title: "Guided Manifestation",
-  description:
-    "Experience a guided journey through visualization, affirmations and intention-setting practices to gain clarity, align your thoughts with your goals and create a positive path toward the life you envision.",
-  duration: "On request",
-},
-{
-  number: "X",
-  type: "MEDITATION",
-  title: "Guided Meditation",
-  description:
-    "Reconnect with your inner calm through guided breathing, visualization and mindfulness practices designed to quiet the mind, release everyday stress and cultivate clarity, relaxation and emotional balance.",
-  duration: "On request",
-},
-{
-    number: "XI",
+    slug: "switch-codes",
+    number: "IX",
     type: "ENERGY",
     title: "Switch Codes",
     description:
@@ -180,7 +88,8 @@ export const services = [
     duration: "On request",
 },
 {
-    number: "XII",
+    slug: "genz-solace",
+    number: "X",
     type: "WELLNESS",
     title: "GenZ Solace",
     description:
@@ -188,17 +97,38 @@ export const services = [
     duration: "On request",
 },
 {
-    number: "XIII",
+    slug: "sigil",
+    number: "XI",
     type: "SOUND",
     title: "Sigil",
     description:
       "Explore the power of sacred symbols and personal intention through a guided sigil practice designed to support clarity, self-discovery and focused manifestation.",
-    duration: "75 min · [PRICE]",
+    duration: "75 min",
+    price: "[PRICE]",
 },
 {
-    number: "XIV",
+    slug: "colours",
+    number: "XII",
     type: "CHROMOTHERAPY",
     title: "Colours",
+    description:
+      "Explore the emotional and symbolic power of colours through guided colour-based activities designed to encourage self-expression, creativity, emotional awareness and inner harmony.",
+    duration: "On request",
+},
+{
+    slug: "sound-healing-therapy",
+    number: "XII",
+    type: "SOUND",
+    title: "Sound Healing Therapy",
+    description:
+      "Explore the emotional and symbolic power of colours through guided colour-based activities designed to encourage self-expression, creativity, emotional awareness and inner harmony.",
+    duration: "On request",
+},
+{
+    slug: "energy-healing",
+    number: "XIV",
+    type: "ENERGY",
+    title: "Energy Healing",
     description:
       "Explore the emotional and symbolic power of colours through guided colour-based activities designed to encourage self-expression, creativity, emotional awareness and inner harmony.",
     duration: "On request",
@@ -241,45 +171,81 @@ export const reasons = [
 ].map((x) => x.split("|"));
 export const packages = [
   {
-    title: "Quick Clarity",
+    title: "Numerology",
     subtitle: "One question, one focused answer",
-    price: "[PRICE]",
-    duration: "30 min · online",
+    price: "1001",
+    duration: "30 minutes",
     features: [
-      "Life path & personal year numbers",
-      "One question: career, love or timing",
-      "Short written summary",
+      "complete Reading 1-1 session with pdf",
     ],
     cta: "Book Quick Clarity",
   },
   {
-    title: "Signature Ritual",
+    title: "Sound Therapy",
     subtitle: "Sound bath + full numerology reading",
-    price: "[PRICE]",
-    duration: "90 min · studio or online",
+    price: "2000",
+    duration: "45 min",
     features: [
-      "Complete chart: life path, destiny, soul urge",
-      "Personal sound bath tuned to your numbers",
-      "Chakra check-in with bowls",
-      "Written report + home practice",
+      "1-1 with consultation and counselling.",
+      "Home 3000 Rs with consultation and counselling"
     ],
     cta: "Book the Signature Ritual",
     featured: true,
   },
   {
-    title: "Healing Journey",
+    title: "Group Sound Bath",
     subtitle: "A 3-session series for lasting change",
-    price: "[PRICE]",
-    duration: "3 × 60 min · over 3–4 weeks",
+    price: "3000",
+    duration: "60 min",
     features: [
-      "Session 1: clear · 2: release · 3: integrate",
-      "Full numerology chart in session 1",
-      "Recorded home meditation",
-      "WhatsApp check-ins between sessions",
+      "\u20B9 7500 for group of 5(\u20B9 1500 per head)",
+      "\u20B9 10000 for group of 10(\u20B9 1000 per head)",
+      "\u20B9 15000 for group of 10(\u20B9 750 per head)",
     ],
     cta: "Start the journey",
   },
+    {
+    title: "Past Life Regression",
+    subtitle: "A 3-session series for lasting change",
+    price: "5000",
+    duration: "60 minutes",
+    features: [
+      "1-1 session along with consultation with recordings",
+    ],
+    cta: "Start the journey",
+  },
+  {
+    title: "Guided Meditation",
+    subtitle: "A 3-session series for lasting change",
+    price: "1000",
+    duration: "60 minutes",
+    features: [
+      "1-1 session along with consultation",
+    ],
+    cta: "Start the journey",
+  },
+  {
+    title: "Guided Meditation",
+    subtitle: "A 3-session series for lasting change",
+    price: "1000",
+    duration: "60 minutes",
+    features: [
+      "1-1 session along with consultation",
+    ],
+    cta: "Start the journey",
+  },
+  {
+  title: "Manifestation",
+  subtitle: "A 3-session series for lasting change",
+  price: "1000",
+  duration: "60 minutes",
+  features: [
+    "1-1 session along with consultation",
+  ],
+  cta: "Start the journey",
+},
 ];
+
 export const events = [
   {
     day: "[DD]",

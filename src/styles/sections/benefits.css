@@ -57,6 +57,7 @@
 
 .benefit-content h2 {
   margin-bottom: 40px;
+  font-size: clamp(2.5rem, 2.5vw, 6rem);
 }
 
 .benefit-grid {
