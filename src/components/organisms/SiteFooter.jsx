@@ -1,4 +1,4 @@
-import { FaInstagram, FaWhatsapp } from "react-icons/fa6";
+import { FaEnvelope, FaInstagram, FaWhatsapp } from "react-icons/fa6";
 import { Container } from "@/components/atoms/Container";
 import { whatsappUrl } from "@/utils/whatsapp";
 import brandLogo from "../../assets/brand logo.png";
@@ -19,7 +19,9 @@ export function SiteFooter() {
           </div>
           <div className="footer-column">
             <b>VISIT</b>
-            <p>52, 1st Main Rd, Venkateshwara Layout, Near BCC Layout, Chandra Layout, Vijayanagar, Bengaluru, Karnataka 560040<br />Monday–Friday: 6:00 PM–9:00 PM <br /> Saturday: 5:00 PM–10:00 PM</p>
+            <p>52, 1st Main Rd, Venkateshwara Layout, Near BCC Layout, Chandra Layout, Vijayanagar, Bengaluru, Karnataka 560040<br /> 
+            Mobile: 9606851492 <br />
+            Monday–Friday: 9:00 AM–8:00 PM <br /> Saturday: 9:00 AM–3:00 PM <br /> Sunday: Holiday</p>
           </div>
           <div className="footer-column">
             <b>CONNECT</b>
@@ -36,7 +38,10 @@ export function SiteFooter() {
                   <span>WhatsApp</span>
                 </a>
               )}
-              <a href="mailto:hello@bimba.example">hello@bimba.example</a>
+              <a href="bimbahealingcenter@gmail.com">
+                <FaEnvelope size={24} aria-hidden="true" className="email"/>
+                <span>bimbahealingcenter@gmail.com</span>
+              </a>
             </div>
           </div>
         </div>
