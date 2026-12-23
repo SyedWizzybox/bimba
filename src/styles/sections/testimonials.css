@@ -10,12 +10,12 @@
 
 .stories-section .center {
   margin-bottom: 56px;
-  text-align: center;
+  text-align: left;
 }
 
 .stories-section .center h2 {
   max-width: 700px;
-  margin-inline: auto;
+  margin-inline: 0;
 }
 
 .quotes-grid {
@@ -25,16 +25,21 @@
 
 .quotes-track {
   display: flex;
-  width: 200%;
+  width: max-content;
   animation: testimonials-slide 72s linear infinite;
 }
 
 .quotes-group {
+  display: flex;
+  flex: 0 0 max-content;
+  gap: 10px;
+  padding-right: 10px;
+}
+
+.quote-slide {
   display: grid;
-  flex: 0 0 50%;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 20px;
-  padding-right: 20px;
+  flex: 0 0 clamp(220px, 24vw, 260px);
+  place-items: center;
 }
 
 .quotes-grid:hover .quotes-track,
@@ -44,34 +49,36 @@
 
 @keyframes testimonials-slide {
   to {
-    transform: translateX(-50%);
+    transform: translateX(-25%);
   }
 }
 
 .quote-card {
   position: relative;
   display: flex;
+  width: 100%;
+  max-width: 250px;
+  height: 280px;
   flex-direction: column;
   gap: 10px;
-  margin: 0;
-  padding: 5%;
+  justify-self: center;
+  margin: 0 auto;
+  min-height: 320px;
+  overflow: hidden;
+  padding: 10%;
   padding-left: calc(5% + 6px); /* Clears the 6px bar cleanly */
+  padding-bottom: 0;
   background: #fff;
   border: 1px solid #e6dccb;
   box-shadow: 0 1px 0 #e6dccb;
-  border-radius: .2rem 0 0 .2rem;
+  border-radius: .5rem;
   transition: transform 0.5s ease;
 }
 
-.quote-card::before {
-  content: "";
-  position: absolute;
-  left: -1px;        /* Sits flush over the card's left border */
-  top: 0px;         /* Pulled inside from the top */
-  bottom: 0px;      /* Pulled inside from the bottom */
-  width: 6px;
-  background: #704214;
-  border-radius: 0 4px 4px 0;
+@media (max-width: 760px) {
+  .quote-card {
+    max-width: 300px;
+  }
 }
 
 
@@ -84,17 +91,20 @@
 .quote-mark {
   color: #c79a4b;
   font-family: "Playfair Display", serif;
-  font-size: clamp(3.6rem, 5vw, 5.4rem);
+  font-size: clamp(5.6rem, 8vw, 7.4rem);
   line-height: 0.5;
 }
 
 .stories-section .quote-card blockquote {
-  flex-grow: 1;
+  display: -webkit-box;
+  overflow: hidden;
   margin: 0;
   font-family: "Playfair Display", serif;
   font-size: clamp(1rem, 0.667vw, 1.8rem);
   line-height: 1.4;
   color: #1b1b1b;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 5;
 }
 
 .person {
@@ -102,7 +112,12 @@
   align-items: center;
   gap: 14px;
   border-top: 1px solid #efe6d6;
-  padding-top: 20px;
+  padding-top: 12px;
+  margin-bottom: 20px;
+}
+
+.quote-card .person {
+  margin-top: auto;
 }
 
 .person > b {

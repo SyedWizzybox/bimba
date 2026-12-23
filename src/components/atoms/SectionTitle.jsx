@@ -1,8 +1,8 @@
 import { Eyebrow } from "./Eyebrow";
 
-export function SectionTitle({ eyebrow, title, children, center = false }) {
+export function SectionTitle({ eyebrow, title, children }) {
   return (
-    <div className={`section-title ${center ? "center" : ""}`}>
+    <div className="section-title">
       {eyebrow && <Eyebrow>{eyebrow}</Eyebrow>}
       <h2>{title}</h2>
       {children && <p>{children}</p>}

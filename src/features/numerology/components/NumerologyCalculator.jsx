@@ -66,6 +66,7 @@ export function NumerologyCalculator() {
               name="birthdate"
               label="DATE OF BIRTH"
               type="date"
+              placeholder="Date of birth"
               required
             />
           </div>

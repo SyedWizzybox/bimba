@@ -23,6 +23,8 @@ const quotes = [
   ],
 ];
 
+const QUOTE_GROUP_COUNT = 4;
+
 export function TestimonialsSection() {
   const trackRef = useRef(null);
   const touchStartRef = useRef({ x: null, index: 0 });
@@ -46,7 +48,7 @@ export function TestimonialsSection() {
 
         if (!slideWidth) return;
 
-        const slideCount = quotes.length * 2;
+        const slideCount = quotes.length * QUOTE_GROUP_COUNT;
         const currentIndex = Math.round(track.scrollLeft / slideWidth);
         const nextIndex = (currentIndex + 1) % slideCount;
 
@@ -87,7 +89,7 @@ export function TestimonialsSection() {
     if (track && x !== null && touch) {
       const swipeDistance = touch.clientX - x;
       const slideWidth = track.clientWidth;
-      const lastSlideIndex = quotes.length * 2 - 1;
+      const lastSlideIndex = quotes.length * QUOTE_GROUP_COUNT - 1;
 
       if (Math.abs(swipeDistance) > 40 && slideWidth) {
         if (swipeDistance < 0 && index === lastSlideIndex) {
@@ -124,23 +126,31 @@ export function TestimonialsSection() {
           }}
         >
           <div className="quotes-track" ref={trackRef}>
-            {[false, true].map((isDuplicate) => (
-              <div
-                className="quotes-group"
-                aria-hidden={isDuplicate}
-                key={isDuplicate ? "duplicate" : "testimonials"}
-              >
-                {quotes.map(([quote, initial, name, meta]) => (
-                  <TestimonialCard
-                    key={`${isDuplicate ? "duplicate-" : ""}${meta}`}
-                    quote={quote}
-                    initial={initial}
-                    name={name}
-                    meta={meta}
-                  />
-                ))}
-              </div>
-            ))}
+            {Array.from({ length: QUOTE_GROUP_COUNT }, (_, groupIndex) => {
+              const isDuplicate = groupIndex > 0;
+
+              return (
+                <div
+                  className="quotes-group"
+                  aria-hidden={isDuplicate}
+                  key={groupIndex}
+                >
+                  {quotes.map(([quote, initial, name, meta]) => (
+                    <div
+                      className="quote-slide"
+                      key={`${isDuplicate ? "duplicate-" : ""}${meta}`}
+                    >
+                      <TestimonialCard
+                        quote={quote}
+                        initial={initial}
+                        name={name}
+                        meta={meta}
+                      />
+                    </div>
+                  ))}
+                </div>
+              );
+            })}
           </div>
         </div>
       </Container>

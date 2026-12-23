@@ -1,8 +1,17 @@
-import { Link } from "react-router-dom";
+import { whatsappUrl } from "@/utils/whatsapp";
 
 export function ServiceCard({ item }) {
+  const enquiryUrl = whatsappUrl
+    ? `${whatsappUrl}?text=${encodeURIComponent(`Hello, I'm interested in ${item.title}.`)}`
+    : "/#services";
+
   return (
-    <Link className="service-card tile" to={`/services/${item.slug}`}>
+    <a
+      className="service-card tile"
+      href={enquiryUrl}
+      target={whatsappUrl ? "_blank" : undefined}
+      rel={whatsappUrl ? "noopener noreferrer" : undefined}
+    >
       <h3>{item.title}</h3>
       <p>{item.description}</p>
       <div className="card-bottom">
@@ -14,8 +23,8 @@ export function ServiceCard({ item }) {
             </span>
           )}
         </div>
-        <span aria-hidden="true">Explore service →</span>
+        <span aria-hidden="true">Enquire via WhatsApp →</span>
       </div>
-    </Link>
+    </a>
   );
 }

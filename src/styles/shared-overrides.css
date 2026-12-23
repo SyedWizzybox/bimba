@@ -2,8 +2,7 @@
 .container,
 .site-header .container,
 .site-footer .container,
-main > section > .container,
-main > .marquee > .container {
+main > section > .container {
   padding: 0;
   background: transparent;
 }
@@ -13,6 +12,12 @@ main > section:not([class]) {
   margin-bottom: 80px;
   padding: 50px;
   background: #fff6eb;
+}
+
+main > section.section:not(.hero) h2,
+main > section.services-list-page h1 {
+  font-size: 2.5rem;
+  text-align: left;
 }
 
 @media (max-width: 760px) {
@@ -74,7 +79,7 @@ main > section:not([class]) {
 .pricing-section .price-card.featured {
   border: 0;
   border-radius: 10px;
-  padding: 22px 18px 20px;
+  padding: 10%;
   background: #e7d5b2;
   box-shadow: none;
   color: #243247;
@@ -102,7 +107,7 @@ main > section:not([class]) {
 .pricing-section .price-card li {
   color: #243247;
   font-family: inherit;
-  font-size: clamp(0.75rem, 1.0417vw, 0.875rem);
+  font-size: clamp(0.75rem, 1.0417vw, 0.79rem);
 }
 
 .pricing-section .price-card small {
@@ -264,8 +269,8 @@ main > section.hero > .container {
   z-index: 1;
   background: linear-gradient(
     100deg,
-    rgba(255, 246, 235, 0.6) 0%,
-    rgba(255, 246, 235, 0.46) 52%,
+    rgba(255, 246, 235, 0.822) 0%,
+    rgba(255, 246, 235, 0.586) 52%,
     rgba(112, 66, 20, 0.26) 100%
   );
   pointer-events: none;
@@ -295,22 +300,6 @@ main > section.hero > .container {
   text-shadow: 0 1px 5px rgba(36, 33, 40, 0.8);
 }
 
-.hero-image {
-  background: rgba(112, 66, 20, 0.4);
-}
-
-.hero-image-caption {
-  text-shadow: 0 1px 5px rgba(0, 0, 0, 0.75);
-}
-
-.hero-event {
-  background: rgba(183, 105, 0, 0.8);
-}
-
-.hero-number {
-  background: rgba(59, 46, 107, 0.78);
-}
-
 .hero .btn-outline {
   border: none;
   background: linear-gradient(140deg, #B76900 0%, #DB9C0F 100%);
@@ -329,10 +318,6 @@ main > section.hero > .container {
 
   .hero-grid {
     grid-template-columns: minmax(0, 1fr);
-  }
-
-  .hero-art {
-    display: none;
   }
 
   .hero-copy {
@@ -395,14 +380,6 @@ main > section.hero > .container {
     gap: 14px;
   }
 
-  .quotes-group {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .quotes-group > :last-child {
-    grid-column: 1 / -1;
-  }
-
   .events-layout,
   .faq-layout {
     grid-template-columns: minmax(0, 1.35fr) minmax(280px, 0.85fr);
@@ -412,8 +389,7 @@ main > section.hero > .container {
   .about-section > .container,
   .benefits-section > .container,
   .why-section > .container,
-  .numerology-box,
-  .newsletter > .container {
+  .numerology-box {
     gap: clamp(28px, 4vw, 40px);
   }
 }
@@ -423,10 +399,6 @@ main > section.hero > .container {
     max-width: 680px;
     margin-inline: auto;
     text-align: center;
-  }
-
-  .hero-art {
-    display: none;
   }
 
   .hero-lede {
@@ -442,8 +414,7 @@ main > section.hero > .container {
   .why-section > .container,
   .events-layout,
   .faq-layout,
-  .numerology-box,
-  .newsletter > .container {
+  .numerology-box {
     grid-template-columns: minmax(0, 1fr);
   }
 

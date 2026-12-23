@@ -1,13 +1,7 @@
 /* Services */
 .services-section {
   background: var(--night);
-}
-.services-section h2
-{
-  font-size: clamp(3.25rem, 3.6vw, 6rem);
-  font-weight: 400;
-  letter-spacing: -0.72px;
-  line-height: 0.98;
+  margin-inline: auto;
 }
 
 .services-heading > div {
@@ -19,6 +13,263 @@
   margin: 0;
   color: var(--muted);
   line-height: 1.7;
+}
+
+.services-directory {
+  border-top: 1px solid var(--line-light);
+}
+
+.service-row {
+  position: relative;
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr) minmax(90px, auto) 40px;
+  align-items: start;
+  gap: 16px;
+  border-bottom: 1px solid var(--line-light);
+  padding: 20px 10px;
+  color: var(--text);
+  transition: background-color 450ms ease;
+}
+
+.service-row-icon {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  grid-column: 1;
+  grid-row: 1;
+  place-items: center;
+  border: 1px solid var(--line-light);
+  border-radius: 50%;
+  background: #fff;
+  color: var(--gold-dark);
+  transition: background-color 450ms ease, color 450ms ease, border-color 450ms ease;
+}
+
+.service-row:hover .service-row-icon,
+.service-row.is-expanded .service-row-icon {
+  border-color: var(--gold);
+  background: var(--gold);
+  color: #fff;
+}
+
+.service-row-info {
+  display: grid;
+  grid-column: 2;
+  grid-row: 1;
+  min-width: 0;
+  gap: 7px;
+}
+
+.service-row-category {
+  color: var(--gold-dark);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+}
+
+.service-row-info h3 {
+  margin: 0;
+  color: var(--text);
+  font-family: "Playfair Display", serif;
+  font-size: clamp(1.15rem, 1.6vw, 1.55rem);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.service-row-meta {
+  grid-column: 3;
+  grid-row: 1;
+  display: grid;
+  justify-items: end;
+  gap: 5px;
+  color: var(--muted);
+  font-size: 0.78rem;
+  white-space: nowrap;
+}
+
+.service-row-meta span:last-child:not(:first-child) {
+  color: var(--gold-dark);
+  font-weight: 600;
+}
+
+.service-row-toggle {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  grid-column: 4;
+  grid-row: 1;
+  place-items: center;
+  padding: 0;
+  border: 1px solid var(--line-light);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--gold-dark);
+  cursor: pointer;
+  font-size: 1.1rem;
+  transition: background-color 450ms ease, color 450ms ease, border-color 450ms ease;
+}
+
+.service-row-toggle svg {
+  transition: transform 450ms ease;
+}
+
+.service-row-toggle:hover,
+.service-row-toggle:focus-visible,
+.service-row.is-expanded .service-row-toggle {
+  border-color: var(--gold);
+  background: var(--gold);
+  color: #fff;
+}
+
+.service-row-toggle:focus-visible {
+  outline: 2px solid var(--gold-dark);
+  outline-offset: 3px;
+}
+
+.service-row-details {
+  grid-column: 2 / -1;
+  grid-row: 2;
+  max-height: 0;
+  overflow: hidden;
+  padding-top: 0;
+  opacity: 0;
+  visibility: hidden;
+  transition: max-height 500ms ease, opacity 450ms ease, padding-top 500ms ease, visibility 0s linear 500ms;
+}
+
+.service-row-details-inner {
+  max-width: 760px;
+}
+
+.service-row-details-inner p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.7;
+}
+
+.service-row.is-expanded .service-row-details {
+  max-height: 400px;
+  padding-top: 12px;
+  opacity: 1;
+  visibility: visible;
+  transition-delay: 0s;
+}
+
+@media (hover: hover) and (min-width: 1025px) {
+  .service-row:not(.is-expanded):hover .service-row-toggle svg {
+    transform: rotate(180deg);
+  }
+}
+
+@media (hover: hover) {
+  .service-row:hover {
+    background: rgba(183, 105, 0, 0.045);
+  }
+
+  .service-row:hover .service-row-details {
+    max-height: 400px;
+    padding-top: 12px;
+    opacity: 1;
+    visibility: visible;
+    transition-delay: 0s;
+  }
+}
+
+@media (max-width: 1024px) {
+  .services-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 36px;
+  }
+
+  .service-row {
+    grid-template-columns: 40px minmax(0, 1fr) minmax(82px, auto) 36px;
+    gap: 12px;
+    padding-inline: 4px;
+  }
+
+  .service-row-icon {
+    width: 34px;
+    height: 34px;
+  }
+
+  .service-row-toggle {
+    width: 32px;
+    height: 32px;
+  }
+}
+
+@media (max-width: 760px) {
+  .service-row {
+    grid-template-columns: 32px minmax(0, 1fr) 32px;
+    gap: 10px;
+    padding: 18px 2px;
+  }
+
+  .service-row-icon {
+    width: 30px;
+    height: 30px;
+  }
+
+  .service-row-info {
+    grid-column: 2;
+  }
+
+  .service-row-meta {
+    grid-column: 2;
+    grid-row: 2;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    white-space: normal;
+  }
+
+  .service-row-toggle {
+    grid-column: 3;
+    grid-row: 1;
+  }
+
+  .service-row-details {
+    grid-column: 2 / -1;
+    grid-row: 3;
+  }
+
+  .services-more {
+    margin-top: 28px;
+  }
+}
+
+@media (max-width: 430px) {
+  .service-row {
+    grid-template-columns: 28px minmax(0, 1fr) 30px;
+    gap: 8px;
+    padding: 16px 0;
+  }
+
+  .service-row-icon {
+    width: 28px;
+    height: 28px;
+  }
+
+  .service-row-info h3 {
+    font-size: 1.1rem;
+  }
+
+  .service-row-category {
+    letter-spacing: 0.1em;
+  }
+
+  .service-row-meta {
+    gap: 4px 10px;
+    font-size: 0.72rem;
+  }
+
+  .service-row-toggle {
+    width: 30px;
+    height: 30px;
+  }
 }
 
 .service-card {
@@ -35,40 +286,6 @@
 
 .service-card:hover {
   color: var(--text);
-}
-
-.service-card-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-
-.service-index {
-  display: grid;
-  width: 56px;
-  height: 56px;
-  place-items: center;
-  border: 1px solid var(--gold);
-  border-radius: 50%;
-  color: var(--gold);
-  font-family: "Playfair Display", serif;
-  font-size: clamp(1.2rem, 1.6667vw, 1.8rem);
-}
-
-.service-type {
-  border: 1px solid var(--line-light);
-  border-radius: 999px;
-  padding: 6px 12px;
-  color: var(--lavender);
-  font-size: clamp(0.6rem, 0.8333vw, 0.9rem);
-  letter-spacing: 0.18em;
-}
-.services h2
-{
-  font-size: clamp(3.25rem, 3.6vw, 6rem);
-  font-weight: 400;
-  letter-spacing: -0.72px;
-  line-height: 0.98;
 }
 
 .service-card h3 {
@@ -125,11 +342,9 @@
   gap: 10px;
 }
 
-.services-list-page h1,
-.service-detail-card h1 {
+.services-list-page h1 {
   margin: 0;
   font-family: "Playfair Display", serif;
-  font-size: clamp(2.6rem, 5vw, 5rem);
   font-weight: 400;
   line-height: 1.05;
 }
@@ -141,35 +356,5 @@
 .services-back-link {
   display: inline-flex;
   margin-top: 36px;
-}
-
-.service-detail-card {
-  max-width: 860px;
-  margin: 0 auto;
-  border: 1px solid var(--line);
-  border-radius: 28px;
-  padding: clamp(28px, 6vw, 72px);
-  background: var(--night-soft);
-}
-
-.service-detail-card .services-back-link {
-  margin: 0 0 44px;
-}
-
-.service-detail-card h1 {
-  margin-bottom: 24px;
-}
-
-.service-detail-description {
-  max-width: 680px;
-  margin: 0 0 24px;
-  color: var(--muted);
-  font-size: clamp(1rem, 1.4vw, 1.25rem);
-  line-height: 1.8;
-}
-
-.service-detail-duration {
-  margin-bottom: 28px;
-  color: var(--muted-light);
 }
 

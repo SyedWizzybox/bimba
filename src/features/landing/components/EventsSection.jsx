@@ -20,7 +20,7 @@ export function EventsSection() {
             <div className="events-list">{events.map((event) => <EventCard key={event.title} event={event} />)}</div>
             <a
               className="events-calendar-link"
-              href={whatsappUrl || "#book"}
+              href={whatsappUrl || "/#services"}
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -39,7 +39,7 @@ export function EventsSection() {
                   <div>
                     <small>{meta}</small>
                     <a
-                      href={whatsappUrl || "#book"}
+                      href={whatsappUrl || "/#services"}
                       target="_blank"
                       rel="noopener noreferrer"
                     >

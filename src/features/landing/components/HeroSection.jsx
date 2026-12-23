@@ -7,13 +7,13 @@ export function HeroSection() {
       <div className="hero-video-background" aria-hidden="true">
         <iframe
           title="Bimba Wellness background video"
-          src="https://www.youtube-nocookie.com/embed/D_Zm2yAcOB4?autoplay=1&mute=1&controls=0&loop=1&playlist=D_Zm2yAcOB4&playsinline=1&rel=0&modestbranding=1&start=0&end=30"
+          src="https://www.youtube-nocookie.com/embed/D_Zm2yAcOB4?autoplay=1&mute=1&controls=0&loop=1&playlist=D_Zm2yAcOB4&playsinline=1&rel=0&modestbranding=1&cc_load_policy=0&iv_load_policy=3&start=0&end=30"
           allow="autoplay; encrypted-media; picture-in-picture"
           referrerPolicy="strict-origin-when-cross-origin"
           tabIndex={-1}
+          className="h-[118%] w-[118%] -translate-x-[7.5%] -translate-y-[7.5%]"
         />
       </div>
-      {/* Video opacity */}
       <div className="hero-video-overlay" aria-hidden="true" />
       <svg className="hero-rings" viewBox="0 0 800 800" aria-hidden="true">
         <circle className="ring" cx="400" cy="400" r="300" />
@@ -43,28 +43,6 @@ export function HeroSection() {
               </a>
             </div>
           </div>
-          {/* <div className="hero-art">
-            <div className="hero-image">
-              <svg className="bowl-illustration" viewBox="0 0 200 200" aria-hidden="true">
-                <ellipse cx="100" cy="150" rx="80" ry="14" />
-                <path d="M24 92 Q100 92 176 92 Q168 150 100 152 Q32 150 24 92Z" />
-                <ellipse cx="100" cy="92" rx="76" ry="12" />
-                <ellipse className="bowl-center" cx="100" cy="92" rx="60" ry="8" />
-                <path className="bowl-ring" d="M30 60 Q100 30 170 60" />
-                <path className="bowl-ring bowl-ring-faint" d="M44 40 Q100 14 156 40" />
-              </svg>
-              <span className="hero-image-caption">[ PHOTO · HIMALAYAN BOWL ]</span>
-            </div>
-            <div className="hero-tile hero-event">
-              <span>NEXT GROUP SOUND BATH</span>
-              <strong>Full Moon Circle</strong>
-              <span>[DATE] · [VENUE]</span>
-            </div>
-            <div className="hero-tile hero-number">
-              <strong>7</strong>
-              <span>THE SEEKER</span>
-            </div>
-          </div> */}
         </div>
       </Container>
     </section>

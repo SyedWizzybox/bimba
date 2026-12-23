@@ -23,7 +23,6 @@ export function SiteHeader() {
           <Link className="brand brand-logo" to="/#top" aria-label="Bimba Wellness and Healing home">
             <img src={brandLogo} alt="" />
             <span className="center-type">HOLISTIC CENTRE</span>
-            {/* <span className="tagline">HEAL. REALIGN. AWAKEN.</span> */}
           </Link>
           <nav className={open ? "nav-links show" : "nav-links"}>
             {links.map(([label, url]) => (
