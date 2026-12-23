@@ -34,13 +34,12 @@ export function MarketingLayout() {
       <SiteFooter />
       <a
         className="chat-button"
-        href={whatsappUrl || "#book"}
+        href={whatsappUrl || "/#services"}
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Chat with Bimba on WhatsApp"
       >
-        <FaWhatsapp size={28} aria-hidden="true" />
-        <span>Chat with us</span>
+        <FaWhatsapp size={40} aria-hidden="true" />
       </a>
     </>
   );

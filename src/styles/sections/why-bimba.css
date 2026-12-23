@@ -5,9 +5,14 @@
 }
 
 .why-intro {
-  position: sticky;
-  top: 120px;
   align-self: start;
+}
+
+@media (min-width: 1025px) {
+  .why-intro {
+    position: sticky;
+    top: 120px;
+  }
 }
 
 .why-intro > p:not(.eyebrow) {

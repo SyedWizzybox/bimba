@@ -1,7 +1,6 @@
 export const services = [
   {
     slug: "sound-therapy",
-    number: "I",
     type: "SOUND",
     title: "Sound Therapy",
     description:
@@ -11,7 +10,6 @@ export const services = [
   },
   {
     slug: "numerology",
-    number: "II",
     type: "NUMEROLOGY",
     title: "Numerology",
     description:
@@ -21,7 +19,6 @@ export const services = [
   },
 {
     slug: "chakra-healing",
-    number: "III",
     type: "ENERGY",
     title: "Chakra Healing",
     description:
@@ -31,7 +28,6 @@ export const services = [
   },
   {
     slug: "manifestation",
-    number: "IV",
     type: "MANIFESTATION",
     title: "Manifestation",
     description:
@@ -42,7 +38,6 @@ export const services = [
   
   {
   slug: "guided-meditation",
-  number: "V",
   type: "MEDITATION",
   title: "Guided Meditation",
   description:
@@ -52,7 +47,6 @@ export const services = [
 },
 {
     slug: "past-life-regression-therapy",
-    number: "III",
     type: "HYPNOTHERAPY",
     title: "Past Life Regression Therapy",
     description:
@@ -62,7 +56,6 @@ export const services = [
   },
   {
     slug: "dance-therapy",
-    number: "VII",
     type: "MOVEMENT",
     title: "Dance Therapy",
     description:
@@ -71,7 +64,6 @@ export const services = [
   },
   {
     slug: "switch-words",
-  number: "VIII",
   type: "MANIFESTATION",
   title: "Switch Words",
   description:
@@ -80,7 +72,6 @@ export const services = [
 },
 {
     slug: "switch-codes",
-    number: "IX",
     type: "ENERGY",
     title: "Switch Codes",
     description:
@@ -89,7 +80,6 @@ export const services = [
 },
 {
     slug: "genz-solace",
-    number: "X",
     type: "WELLNESS",
     title: "GenZ Solace",
     description:
@@ -98,17 +88,14 @@ export const services = [
 },
 {
     slug: "sigil",
-    number: "XI",
     type: "SOUND",
     title: "Sigil",
     description:
       "Explore the power of sacred symbols and personal intention through a guided sigil practice designed to support clarity, self-discovery and focused manifestation.",
-    duration: "75 min",
-    price: "[PRICE]",
+    duration: "On request",
 },
 {
     slug: "colours",
-    number: "XII",
     type: "CHROMOTHERAPY",
     title: "Colours",
     description:
@@ -117,7 +104,6 @@ export const services = [
 },
 {
     slug: "sound-healing-therapy",
-    number: "XII",
     type: "SOUND",
     title: "Sound Healing Therapy",
     description:
@@ -126,7 +112,6 @@ export const services = [
 },
 {
     slug: "energy-healing",
-    number: "XIV",
     type: "ENERGY",
     title: "Energy Healing",
     description:
@@ -172,29 +157,24 @@ export const reasons = [
 export const packages = [
   {
     title: "Numerology",
-    subtitle: "One question, one focused answer",
     price: "1001",
     duration: "30 minutes",
     features: [
       "complete Reading 1-1 session with pdf",
     ],
-    cta: "Book Quick Clarity",
   },
   {
     title: "Sound Therapy",
-    subtitle: "Sound bath + full numerology reading",
     price: "2000",
     duration: "45 min",
     features: [
       "1-1 with consultation and counselling.",
       "Home 3000 Rs with consultation and counselling"
     ],
-    cta: "Book the Signature Ritual",
     featured: true,
   },
   {
     title: "Group Sound Bath",
-    subtitle: "A 3-session series for lasting change",
     price: "3000",
     duration: "60 min",
     features: [
@@ -202,47 +182,38 @@ export const packages = [
       "\u20B9 10000 for group of 10(\u20B9 1000 per head)",
       "\u20B9 15000 for group of 10(\u20B9 750 per head)",
     ],
-    cta: "Start the journey",
   },
     {
     title: "Past Life Regression",
-    subtitle: "A 3-session series for lasting change",
     price: "5000",
     duration: "60 minutes",
     features: [
       "1-1 session along with consultation with recordings",
     ],
-    cta: "Start the journey",
   },
   {
-    title: "Guided Meditation",
-    subtitle: "A 3-session series for lasting change",
+    title: "Chakra healing",
     price: "1000",
     duration: "60 minutes",
     features: [
       "1-1 session along with consultation",
     ],
-    cta: "Start the journey",
   },
   {
     title: "Guided Meditation",
-    subtitle: "A 3-session series for lasting change",
     price: "1000",
     duration: "60 minutes",
     features: [
       "1-1 session along with consultation",
     ],
-    cta: "Start the journey",
   },
   {
   title: "Manifestation",
-  subtitle: "A 3-session series for lasting change",
   price: "1000",
   duration: "60 minutes",
   features: [
     "1-1 session along with consultation",
   ],
-  cta: "Start the journey",
 },
 ];
 
@@ -270,28 +241,204 @@ export const events = [
   },
 ];
 export const faqs = [
-  [
-    `Is this my first time — which session should I pick?`,
-    `Most first-timers start with a group sound bath or the Signature Ritual. Book a free discovery call if you're unsure and we'll suggest one.`,
-  ],
-  [
-    `What do I need to bring or wear?`,
-    `Loose, comfortable clothes and a water bottle. Mats, bolsters, blankets and eye pillows are provided at the studio.`,
-  ],
-  [
-    `How does an online numerology reading work?`,
-    `Share your full birth name and date of birth when booking. We meet on a video call and you receive your written report afterwards.`,
-  ],
-  [
-    `Is sound healing safe for everyone?`,
-    `It is gentle for most people. Please tell us beforehand if you are pregnant, have epilepsy, a pacemaker or metal implants, or are sensitive to sound — we'll adapt or advise you to check with your doctor.`,
-  ],
-  [
-    `How many sessions will I need?`,
-    `Many people feel a shift after one session; for deeper change we suggest a short series of 3, about a week apart.`,
-  ],
-  [
-    `What is your cancellation policy?`,
-    `Free rescheduling up to [48] hours before your session. [Add your refund policy here.]`,
-  ],
+  {
+    category: "Numerology",
+    questions: [
+      [
+        "What is numerology?",
+        "Numerology is a belief-based system that interprets the symbolic significance of numbers associated with your birth date and name.",
+      ],
+      [
+        "How can numerology help me?",
+        "It can offer a framework for self-reflection, understanding personal strengths, challenges and life goals.",
+      ],
+      [
+        "What details are required for a numerology consultation?",
+        "Full name as per official documents, date of birth and contact number.",
+      ],
+      [
+        "Can numerology suggest a name correction?",
+        "Yes. Numerologists may suggest alternative spellings based on particular numerology systems.",
+      ],
+      [
+        "Can numerology predict my future?",
+        "Numerology is not a scientifically validated prediction method. It is generally used for personal reflection and guidance.",
+      ],
+      [
+        "Can numerology help with career, relationships and finances?",
+        "It can provide symbolic insights to help you reflect on your choices and priorities.",
+      ],
+    ],
+  },
+  {
+    category: "Sound Healing Therapy",
+    questions: [
+      [
+        "What is sound healing?",
+        "Sound healing is a relaxation practice that uses vibrations, tones and rhythmic sounds to create a calming environment.",
+      ],
+      [
+        "Which instruments are used at BIMBA?",
+        "• Tibetan Singing Bowls\n• Guardian Bells\n• Tingsha Cymbals\n• Ghungroo\n• Kalimba\n• Other therapeutic sound instruments",
+      ],
+      [
+        "What are the benefits of sound therapy?",
+        "It may support relaxation, stress management, mindfulness and emotional well-being.",
+      ],
+      [
+        "Can sound healing help with anxiety and sleep difficulties?",
+        "Some people find sound sessions relaxing. However, it is not a replacement for professional mental healthcare or medical treatment.",
+      ],
+      [
+        "How long does a session last?",
+        "Usually 30–60 minutes, depending on the session.",
+      ],
+      ["Do I need any prior experience?", "No. Beginners are welcome."],
+    ],
+  },
+  {
+    category: "Past Life Regression (PLR)",
+    questions: [
+      [
+        "What is Past Life Regression?",
+        "PLR is a guided relaxation and imagery practice in which participants explore experiences or narratives that may feel connected to previous lives.",
+      ],
+      [
+        "Why do people choose PLR?",
+        "Some people explore it for self-reflection, emotional exploration and personal meaning.",
+      ],
+      [
+        "Is past life regression scientifically proven?",
+        "No. Memories or experiences during regression cannot be verified as actual past-life memories.",
+      ],
+      [
+        "Will I be hypnotised or unconscious?",
+        "Sessions may involve relaxation or hypnotic techniques. You remain able to communicate, and the process should be voluntary.",
+      ],
+      [
+        "Can everyone undergo PLR?",
+        "Suitability should be assessed individually. People with significant psychological distress should consult a qualified mental health professional before considering it.",
+      ],
+      [
+        "How many sessions are required?",
+        "It depends on the individual's goals and experience.",
+      ],
+    ],
+  },
+  {
+    category: "Manifestation",
+    questions: [
+      [
+        "What is manifestation?",
+        "Manifestation is a practice of focusing on personal goals through intention, positive thinking, visualization and purposeful action.",
+      ],
+      [
+        "Does manifestation really work?",
+        "Goal setting, visualization and consistent action can support motivation. There is no scientific evidence that thoughts alone attract external events.",
+      ],
+      [
+        "What are manifestation techniques?",
+        "• 369 Method\n• Scripting\n• Vision Board\n• Gratitude Practice\n• Affirmations\n• Guided Visualization\n• Switchwords",
+      ],
+      [
+        "Can I manifest money, love and career success?",
+        "You can use manifestation practices to clarify your goals and encourage positive, practical steps towards them.",
+      ],
+      [
+        "How long does manifestation take?",
+        "There is no fixed timeline. Results depend on circumstances, opportunities and actions.",
+      ],
+      [
+        "Can I learn manifestation as a beginner?",
+        "Absolutely! Beginners are welcome.",
+      ],
+    ],
+  },
+  {
+    category: "Guided Meditation",
+    questions: [
+      [
+        "What is guided meditation?",
+        "It is a meditation practice led by a facilitator or recorded voice to help you focus your attention and relax.",
+      ],
+      [
+        "What are the benefits?",
+        "It may help develop mindfulness, relaxation, emotional awareness and stress management.",
+      ],
+      [
+        "Do I need to know meditation before joining?",
+        "No. Beginners can easily participate.",
+      ],
+      [
+        "How long should I meditate?",
+        "Beginners can start with 5–10 minutes and gradually increase the duration.",
+      ],
+      [
+        "Can guided meditation improve sleep?",
+        "Relaxation meditation may help some people unwind before bedtime.",
+      ],
+      [
+        "Can I practise meditation at home?",
+        "Yes. Regular practice in a comfortable and quiet environment can be helpful.",
+      ],
+    ],
+  },
+  {
+    category: "Chakra Healing",
+    questions: [
+      [
+        "What are chakras?",
+        "Chakras are energy centres described in certain Indian spiritual traditions.",
+      ],
+      [
+        "How many main chakras are there?",
+        "Seven commonly described main chakras:\n• Root Chakra – Muladhara\n• Sacral Chakra – Swadhisthana\n• Solar Plexus Chakra – Manipura\n• Heart Chakra – Anahata\n• Throat Chakra – Vishuddha\n• Third Eye Chakra – Ajna\n• Crown Chakra – Sahasrara",
+      ],
+      [
+        "What is chakra balancing?",
+        "It refers to spiritual and relaxation practices intended to create a sense of energetic balance and harmony.",
+      ],
+      [
+        "How is chakra healing performed at BIMBA?",
+        "Through guided meditation, sound therapy, visualization, affirmations and energy-focused relaxation practices.",
+      ],
+      [
+        "Can chakra healing cure physical diseases?",
+        "No. Chakra healing is a complementary wellness practice and is not a medically established treatment for physical or mental illnesses.",
+      ],
+      [
+        "How often should I take chakra healing sessions?",
+        "Frequency depends on personal preference and the type of wellness practice.",
+      ],
+    ],
+  },
+  {
+    category: "General FAQs – BIMBA Holistic Healing Centre",
+    questions: [
+      [
+        "Do I need to book an appointment?",
+        "Yes. Prior appointments are recommended for online and offline consultations.",
+      ],
+      [
+        "Are online consultations available?",
+        "Yes, subject to service availability.",
+      ],
+      [
+        "Are these services suitable for beginners?",
+        "Yes. Most sessions are beginner-friendly.",
+      ],
+      [
+        "Can I combine different healing services?",
+        "Yes. We can discuss suitable combinations based on your goals and preferences.",
+      ],
+      [
+        "Are the sessions confidential?",
+        "Yes. Client privacy and respectful communication are important to us.",
+      ],
+      [
+        "How do I book a session?",
+        "Contact us directly through WhatsApp or phone.",
+      ],
+    ],
+  },
 ];

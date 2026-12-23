@@ -1,6 +1,5 @@
 /* Footer and floating chat */
 .site-footer {
-  /* border-top: 1px solid #2c2450; */
   padding: 56px 0 40px;
   background: var(--night);
 }
@@ -43,17 +42,16 @@
   align-items: center;
   gap: 10px;
   border-radius: 999px;
-  padding: 10px;
-  background: var(--gold);
-  color: #ffffff;
-  font-size: clamp(0.75rem, 1.0417vw, 1.125rem);
+  color: #0abe25;
+  font-size: clamp(0.5rem, 1.0417vw, 1.125rem);
   font-weight: 500;
   transition: transform .5s;
 }
 
 .chat-button:hover {
   transform: translate(0px,-5px);
-   color: #ffffff;
+  color: #0abe25;
+
 }
 
 .sr-only {
@@ -83,8 +81,7 @@
   object-fit: contain;
 }
 
-.footer-brand .brand-logo .center-type,
-.footer-brand .brand-logo .tagline {
+.footer-brand .brand-logo .center-type {
   position: absolute;
   left: 0;
   width: 100%;
@@ -99,7 +96,7 @@
   color: #4b2d62;
   font-size: clamp(7px, 0.7vw, 10px);
   letter-spacing: 0.1em;
-  left: 17%;
+  left: 0;
 }
 
 

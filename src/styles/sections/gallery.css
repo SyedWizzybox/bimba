@@ -16,6 +16,7 @@
 .gallery-head h2,
 .events-top h2 {
   margin: 0;
+  font-size: clamp(2.5rem, 3.5vw, 6rem)
 }
 
 .gallery-grid {
@@ -50,9 +51,15 @@
   transition: transform 0.5s ease, opacity 0.5s ease;
 }
 
-.gallery-grid figure:hover img {
-  transform: scale(1.05);
-  opacity: 0.9;
+@media (min-width: 1025px) and (hover: hover) and (pointer: fine) {
+  .gallery-grid figure:hover {
+    transform: translateY(-4px);
+  }
+
+  .gallery-grid figure:hover img {
+    transform: scale(1.05);
+    opacity: 0.9;
+  }
 }
 
 .gallery-grid figcaption {

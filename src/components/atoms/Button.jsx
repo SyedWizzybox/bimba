@@ -3,7 +3,7 @@ import { whatsappUrl } from "@/utils/whatsapp";
 
 export function Button({
   children,
-  href = whatsappUrl || "#book",
+  href = whatsappUrl || "/#services",
   to,
   variant = "gold",
   type = "button",

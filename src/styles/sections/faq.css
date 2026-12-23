@@ -1,12 +1,22 @@
 /* FAQ */
 .faq-section {
   padding-top: 0;
-  /* background: var(--night); */
 }
 
 .faq-content h2 {
   margin-bottom: 20px;
-  font-size: clamp(2.5rem, 5vw, 3.5rem);
+}
+
+.faq-category + .faq-category {
+  margin-top: 40px;
+}
+
+.faq-category-heading {
+  margin: 0 0 12px;
+  color: var(--text);
+  font-family: "Playfair Display", serif;
+  font-size: clamp(1.2rem, 2vw, 1.65rem);
+  font-weight: 500;
 }
 
 .faq-list {
@@ -45,6 +55,29 @@
   margin: -4px 0 22px;
   color: var(--muted);
   line-height: 1.7;
+  white-space: pre-line;
+}
+
+.faq-load-more {
+  margin-top: 16px;
+  border: 1px solid var(--gold);
+  border-radius: 999px;
+  padding: 10px 18px;
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+.faq-load-more:hover,
+.faq-load-more:focus-visible {
+  background: var(--gold);
+  color: #1b1530;
+}
+
+.faq-load-more:focus-visible {
+  outline: 2px solid var(--gold-dark);
+  outline-offset: 3px;
 }
 
 .prep-card {
@@ -60,7 +93,7 @@
 .prep-card > h3 {
   margin: 0;
   font-family: "Playfair Display", serif;
-  font-size: clamp(1.5rem, 2.0833vw, 2.25rem);
+  font-size: clamp(1.5rem, 1.833vw, 2.25rem);
   font-weight: 500;
 }
 
